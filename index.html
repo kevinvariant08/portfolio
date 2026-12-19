@@ -4,741 +4,548 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kaiyang (Kevin) Hu</title>
-<meta name="description" content="Kaiyang (Kevin) Hu: mathematics student at Dubai College. Research, the olympiad geometry book Beyond the Incenter, writing, projects, honours and piano.">
+<meta name="description" content="Kaiyang (Kevin) Hu, Year 13 at Dubai College, applying to read mathematics. Research papers, the olympiad geometry collection Beyond the Incenter, olympiad results and solutions, projects and piano.">
 <meta property="og:title" content="Kaiyang (Kevin) Hu">
-<meta property="og:description" content="Research, the olympiad geometry book Beyond the Incenter, projects, honours and piano.">
+<meta property="og:description" content="Research papers, the olympiad geometry collection Beyond the Incenter, olympiad results and solutions, projects and piano.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="media/kevin-portrait-sticker.webp">
-<meta name="theme-color" content="#141C33">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141C33'/%3E%3Ccircle cx='32' cy='35' r='22' fill='none' stroke='%23C9A54A' stroke-width='3'/%3E%3Cpath d='M14 46 L36 13 L52 46 Z' fill='none' stroke='%23F3F1EC' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='34' cy='35' r='9' fill='none' stroke='%23EE9AAA' stroke-width='3'/%3E%3C/svg%3E">
+<meta property="og:image" content="media/kevin-portrait.webp">
+<meta name="theme-color" content="#FAF9F6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231D3A66'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='600' fill='%23fff' text-anchor='middle'%3EKH%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..600&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&family=Kalam:wght@400&display=swap">
-<link rel="stylesheet" href="css/site.css">
-<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="css/academic.css">
 </head>
-<body>
+<body id="top">
 
 <a class="sr" href="#about">Skip to content</a>
 
-<header class="bar" aria-label="Site">
-  <a class="chip mag" href="#top" data-cur="Top">Kaiyang Hu</a>
-  <div class="bar-r">
-    <nav class="seg" aria-label="Sections">
-      <span class="blob" aria-hidden="true"></span>
-      <a href="#maths" data-spy="maths">Mathematics</a>
-      <a href="#music" data-spy="music">Music</a>
-      <a href="#projects" data-spy="projects">Projects</a>
-      <a href="#about" data-spy="about">About</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">Kaiyang (Kevin) Hu</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#book">Book</a>
+      <a href="#olympiads">Olympiads</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#projects">Projects</a>
+      <a href="#music">Music</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <button class="snd mag" id="sndBtn" type="button" aria-pressed="false" aria-label="Play my compositions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5V6l10-2v11.5"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></svg><span class="sw" aria-hidden="true"><i></i></span></button>
-    <button class="round mag" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16M4 15h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-    <a class="pill cta mag" href="#contact">Get in touch</a>
   </div>
 </header>
 
-<div class="np" id="np" hidden aria-live="polite">
-  <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
-  <span>Now playing <b id="npTitle">Lullaby in A♭</b></span>
-  <button type="button" id="npNext" aria-label="Next composition"><svg viewBox="0 0 14 14" width="12" height="12" aria-hidden="true"><path d="M2 2 L9 7 L2 12 Z M10 2 h2 v10 h-2 z" fill="currentColor"/></svg></button>
-</div>
+<main>
 
-<div class="menu" id="menu" hidden data-lenis-prevent role="dialog" aria-modal="true" aria-label="Menu">
-  <button class="round close" id="menuClose" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-  <div class="menu-in">
-    <div class="menu-art" aria-hidden="true">
-      <svg viewBox="0 0 320 260">
-        <path d="M160 40 V214 M118 222 h84" stroke="#F3F1EC" stroke-width="7" stroke-linecap="round" fill="none"/>
-        <g><path d="M48 52 L272 68" stroke="#F3F1EC" stroke-width="7" stroke-linecap="round"/>
-          <path d="M48 52 L22 118 M48 52 L74 118" stroke="#F3F1EC" stroke-width="2.5"/><path d="M10 118 h76 l-10 14 h-56 z" fill="#C9A54A" stroke="#F3F1EC" stroke-width="3"/>
-          <path d="M272 68 L246 134 M272 68 L298 134" stroke="#F3F1EC" stroke-width="2.5"/><path d="M234 134 h76 l-10 14 h-56 z" fill="#C9A54A" stroke="#F3F1EC" stroke-width="3"/>
-          <circle cx="36" cy="106" r="11" fill="#E8C76A" stroke="#8E6A14" stroke-width="2"/><circle cx="60" cy="106" r="11" fill="#E8C76A" stroke="#8E6A14" stroke-width="2"/>
-          <circle cx="272" cy="122" r="11" fill="#E05873" stroke="#F3F1EC" stroke-width="2"/></g>
-        <circle cx="160" cy="58" r="8" fill="#F3F1EC"/>
-      </svg>
-    </div>
+<section class="hero" aria-label="Introduction">
+  <div class="wrap">
     <div>
-      <ol>
-        <li><a href="#about">About</a></li>
-        <li><a href="#maths">Mathematics</a></li>
-        <li><a href="#olympiads">Olympiads</a></li>
-        <li><a href="#epq">Research</a></li>
-        <li><a href="#book">The book</a></li>
-        <li><a href="#solutions">Solutions</a></li>
-        <li><a href="kmo.html">Korean MO</a></li>
-        <li><a href="#music">Music</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ol>
+      <p class="where">Dubai College &middot; Dubai, UAE</p>
+      <h1>Kaiyang Hu <span>(Kevin)</span></h1>
+      <p class="role">Year 13 at Dubai College, applying to read mathematics at university. I am the author of <a href="#book"><i>Beyond the Incenter</i></a>, a collection on olympiad geometry, and a pianist and composer.</p>
+      <p class="creds">
+        <span>Silver, BMO Round 1 (2nd in Asia)</span>
+        <span>Gold, Maclaurin Olympiad</span>
+        <span>AIME II 11/15</span>
+        <span>ARSM diploma 49/50</span>
+        <span>1st prize, Steinway Piano Competition GCC</span>
+      </p>
+      <div class="profiles">
+        <a class="btn primary" href="mailto:kevin96496@gmail.com">Email</a>
+        <a class="btn" href="https://www.linkedin.com/in/kevin-hu-83522829b/" target="_blank" rel="noopener">LinkedIn <span class="arr">&#8599;</span></a>
+        <a class="btn" href="https://github.com/kevinvariant08" target="_blank" rel="noopener">GitHub <span class="arr">&#8599;</span></a>
+        <a class="btn" href="https://kevinvariant.com" target="_blank" rel="noopener">Kevinvariant <span class="arr">&#8599;</span></a>
+      </div>
     </div>
-    <div class="menu-foot"><span>Kaiyang (Kevin) Hu, Dubai College</span><a href="mailto:kevin96496@gmail.com">kevin96496@gmail.com</a></div>
-  </div>
-</div>
-
-<main id="top">
-
-<section class="hero" id="hero" aria-label="Introduction">
-  <div class="hero-name">
-    <h1>Kaiyang Hu<span class="kev">Kevin</span></h1>
-    <p class="hero-sub"><span class="two">Mathematics <i>&amp;</i> music.</span> Year 13 at Dubai College, applying to read mathematics. Olympiad medallist, author of an olympiad geometry book, and a prize-winning pianist.</p>
-    <div class="hero-jump"><a class="pill solid mag" href="#maths">Mathematics ↓</a><a class="pill mag" href="#music">Music ↓</a></div>
-  </div>
-  <figure class="sticker" id="sticker">
-    <img src="media/kevin-portrait-sticker.webp" width="692" height="863" alt="Portrait of Kaiyang (Kevin) Hu">
-  </figure>
-  <canvas class="scene" id="heroScene" aria-hidden="true"></canvas>
-  <span class="bubble hi-bubble" id="hiBubble">Hi, I'm Kevin!</span>
-  <span class="bubble obj-label" id="objLabel"></span>
-  <a class="badge" href="papers/Hu_UAE_PISA_2022_Maths_Achievement.pdf" target="_blank" rel="noopener" data-cur="Read" aria-label="Latest: my PISA 2022 research paper (PDF)">
-    <svg viewBox="0 0 128 128" aria-hidden="true"><defs><path id="circ" d="M64 64 m-50 0 a50 50 0 1 1 100 0 a50 50 0 1 1 -100 0"/></defs><text><textPath href="#circ">Latest · PISA 2022 research paper · </textPath></text></svg>
-    <span class="core">New<br>paper</span>
-  </a>
-  <div class="hero-social">
-    <a class="mag" href="https://www.linkedin.com/in/kevin-hu-83522829b/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a>
-    <a class="mag" href="mailto:kevin96496@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.4 2L12 12.4 19.6 7H4.4zM20 8.6l-8 5.7-8-5.7V17h16z"/></svg></a>
+    <figure class="portrait">
+      <img src="media/kevin-portrait.webp" width="612" height="843" alt="Portrait of Kaiyang (Kevin) Hu">
+    </figure>
   </div>
 </section>
 
-<div class="torn"></div>
-
-<section class="band b-paper" id="about" aria-labelledby="about-h">
-  <div class="wrap about-grid">
-    <div class="pop">
-      <span class="tag">About me</span>
-      <h2 class="sr" id="about-h">About me</h2>
-      <div class="lens" id="lens" data-cur="Proof" style="margin-top:1.4rem">
-        <p class="surface">I expected that adding ever-smaller fractions would give a finite total. The harmonic series <em style="color:var(--velvet)">diverges</em>.</p>
-        <div class="under" aria-hidden="true"><p class="math">1 + ½ + (⅓ + ¼) + (⅕ + ⋯ + ⅛) + ⋯<br>&gt; 1 + ½ + ½ + ½ + ⋯ = ∞</p></div>
+<section class="section" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">01</span><h2 id="about-h">About</h2></div>
+    <div class="about">
+      <div class="prose">
+        <p>I expected that adding ever-smaller fractions would give a finite total, but the harmonic series diverges.</p>
+        <p class="eq">1 + &frac12; + (&frac13; + &frac14;) + (&frac15; + &#8943; + &frac18;) + &#8943; &gt; 1 + &frac12; + &frac12; + &frac12; + &#8943; = &infin;</p>
+        <p>It took me pages of drafts to find the grouping that proves it, and I came away knowing that terms shrinking to zero is necessary but not enough. Saccheri was so sure of Euclid's parallel postulate that he walked away from hyperbolic geometry. I want to study mathematics at university to learn the tools for testing intuition properly.</p>
+        <p>I have played the piano since I was three. The piano taught me to break a hard passage into parts and get each one right, which is how I work through a proof. When a younger pianist with small hands kept asking me for fingerings, I built a model that finds them for any pair of hands.</p>
       </div>
-      <button class="pill lens-toggle" id="lensBtn" type="button" aria-expanded="false" aria-controls="lens">Show the proof</button>
-      <div style="display:grid;gap:1rem;margin-top:1.6rem;max-width:38rem">
-        <p>It took me pages of drafts to find the grouping that proves it, and I came away knowing that terms shrinking to zero is necessary but not enough. Saccheri was so sure of Euclid's parallel postulate that he walked away from hyperbolic geometry. I want to study maths at university to learn the tools for testing intuition properly.</p>
-        <p>I have played the piano since I was three. It taught me to break a hard passage into parts and get each one exactly right, which is how I work through a proof. When a younger pianist with small hands kept asking me for fingerings, I built a model that finds them for any pair of hands instead.</p>
-      </div>
-    </div>
-    <div class="index-card pop">
-      <span class="hand">Kaiyang (Kevin) Hu</span>
-      <dl>
+      <dl class="facts">
         <div><dt>School</dt><dd>Dubai College, since 2020</dd></div>
-        <div><dt>A levels</dt><dd>Maths, Further Maths, Physics, Computer Science</dd></div>
-        <div><dt>GCSEs</dt><dd>Straight 9s (2025), and 194/200 in GCSE Music, the highest mark in the world</dd></div>
-        <div><dt>Olympiads</dt><dd>BMO1 Silver, BMO2 Merit, Maclaurin Gold, AIME 11/15</dd></div>
-        <div><dt>UKMT</dt><dd>Gold six times, 135/135 in the IMC, 125/125 in the SMC twice</dd></div>
-        <div><dt>Roles</dt><dd>Deputy Head of the Maths Society, Head of the Applied Maths Club</dd></div>
+        <div><dt>A levels</dt><dd>Mathematics, Further Mathematics, Physics, Computer Science</dd></div>
+        <div><dt>GCSEs</dt><dd>Straight 9s (2025), with 194/200 in GCSE Music, the highest mark in the world</dd></div>
+        <div><dt>Roles</dt><dd>Deputy Head of the Mathematics Society, Head of the Applied Maths Club</dd></div>
         <div><dt>Languages</dt><dd>Chinese, English, French, some Arabic</dd></div>
       </dl>
     </div>
   </div>
 </section>
 
-<div class="torn"></div>
-
-<section class="band b-navy chapter" id="maths" aria-labelledby="maths-h">
-  <div class="wrap chapter-grid">
-    <div class="chapter-copy pop">
-      <p class="part">Part one</p>
-      <h2 class="chapter-title" id="maths-h">Mathematics</h2>
-      <p class="lede soft">Olympiads, research, my geometry book and my writing.</p>
-      <nav class="jump" aria-label="Mathematics">
-        <a class="pill mag" href="#olympiads">Olympiads</a><a class="pill mag" href="#epq">Research</a><a class="pill mag" href="#book">The book</a><a class="pill mag" href="#writing">Writing</a>
-      </nav>
+<section class="section tint" id="glance" aria-labelledby="glance-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">02</span><h2 id="glance-h">At a glance</h2></div>
+    <div class="stats">
+      <div class="stat"><b>125/125</b><span>UKMT Senior Mathematical Challenge, 2024 and 2025</span></div>
+      <div class="stat"><b>Top 20</b><span>Gold, UKMT Maclaurin Olympiad 2025, global ranking</span></div>
+      <div class="stat"><b>2nd in Asia</b><span>Silver, British Mathematical Olympiad Round 1, 2025</span></div>
+      <div class="stat"><b>11/15</b><span>AIME II 2026, top 8%</span></div>
+      <div class="stat"><b>2</b><span>Research papers, on PISA 2022 data and on random walks</span></div>
+      <div class="stat"><b>100+</b><span>Problems in <i>Beyond the Incenter</i>, with nearly 180 diagrams</span></div>
+      <div class="stat"><b>49/50</b><span>ABRSM ARSM performance diploma, among the highest recorded</span></div>
+      <div class="stat"><b>1st</b><span>Steinway Piano Competition GCC, Dubai, 2025</span></div>
     </div>
-    <figure class="geo" id="geoFig" data-cur="Drag">
-      <canvas id="geo" aria-hidden="true"></canvas>
-      <button class="handle" data-v="0" type="button" aria-label="Vertex A. Drag it, or use the arrow keys."></button>
-      <button class="handle" data-v="1" type="button" aria-label="Vertex B. Drag it, or use the arrow keys."></button>
-      <button class="handle" data-v="2" type="button" aria-label="Vertex C. Drag it, or use the arrow keys."></button>
-      <figcaption><span><i>OI</i> = <b id="oiVal">0.000</b></span><span>√(<i>R</i>² − 2<i>Rr</i>) = <b id="eulVal">0.000</b></span><span class="hand">Euler's formula: OI² = R² − 2Rr</span></figcaption>
-    </figure>
   </div>
 </section>
 
-<div class="torn"></div>
-
-<section class="band b-paper" id="olympiads" aria-labelledby="oly-h">
+<section class="section" id="research" aria-labelledby="research-h">
   <div class="wrap">
-    <div class="title-row pop">
-      <h3 class="title" id="oly-h">Olympiads &amp; competitions</h3>
-      <p class="soft" style="max-width:26rem">UKMT, the British Mathematical Olympiad and the AMC series. Rankings are as reported by each competition.</p>
-    </div>
-    <div class="scores pop">
-      <div class="score"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="arc" cx="60" cy="60" r="52" style="--f:1"/></svg><b>135<small>/135</small></b><span>Intermediate Mathematical Challenge</span></div>
-      <div class="score"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="arc" cx="60" cy="60" r="52" style="--f:1"/></svg><b>125<small>/125</small></b><span>Senior Mathematical Challenge, 2024 and 2025</span></div>
-      <div class="score"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle class="arc" cx="60" cy="60" r="52" style="--f:.7333"/></svg><b>11<small>/15</small></b><span>AIME II 2026, top 8%</span></div>
-      <div class="score count"><b>×6</b><span>UKMT golds, with olympiad qualification</span></div>
-      <div class="score count"><b>×4</b><span>Highest UKMT score in the school</span></div>
-    </div>
-    <ul class="medals pop">
-      <li><i class="disc gold"></i><b>Gold</b><span>UKMT Maclaurin Olympiad, 2025</span><em>Global top 20</em></li>
-      <li><i class="disc silver"></i><b>Silver</b><span>British Mathematical Olympiad Round 1, 2025</span><em>2nd highest in Asia, highest in school, global top 40</em></li>
-      <li><i class="disc merit"></i><b>Merit</b><span>British Mathematical Olympiad Round 2, 2026</span><em>Highest in year, global top 50</em></li>
-      <li><i class="disc bronze"></i><b>Bronze</b><span>Senior ISMTF, 2026</span></li>
-      <li><i class="disc silver"></i><b>Silver</b><span>UKMT Hamilton Olympiad, 2024</span></li>
-      <li><i class="disc bronze"></i><b>Bronze</b><span>UKMT Cayley Olympiad, 2023</span></li>
-      <li><i class="disc gold"></i><b>Gold and Bronze</b><span>UKMT Junior Mathematical Olympiad, 2021 and 2022</span></li>
-      <li><i class="disc merit"></i><b>Distinction</b><span>AMC 12B Honor Roll, 2026</span><em>AIME qualification</em></li>
-    </ul>
-    <details class="more-story all-results" id="all-honours"><summary><i>+</i> Every result, in order</summary>
-      <div class="ledger-grid" id="all-honours">
-      <div class="ledger">
-        <h3>Mathematics</h3>
-        <ul>
-          <li><span class="yr">2026</span><span><b>Merit, British Mathematical Olympiad Round 2</b><span class="n">Highest in year, global top 50</span></span></li>
-          <li><span class="yr">2026</span><span><b>Bronze, Senior ISMTF</b></span></li>
-          <li><span class="yr">2026</span><span><b>AIME II, 11 out of 15</b><span class="n">Top 8%</span></span></li>
-          <li><span class="yr">2026</span><span><b>AMC 12B Honor Roll of Distinction</b><span class="n">AIME qualification</span></span></li>
-          <li><span class="yr">2025</span><span><b>Silver, British Mathematical Olympiad Round 1</b><span class="n">2nd highest in Asia, highest in school, global top 40</span></span></li>
-          <li><span class="yr">2025</span><span><b>Gold, UKMT Maclaurin Olympiad</b><span class="n">Global top 20</span></span></li>
-          <li><span class="yr">2024, 2025</span><span><b>125/125, UKMT Senior Mathematical Challenge</b><span class="n">A perfect score, twice</span></span></li>
-          <li><span class="yr">UKMT</span><span><b>135/135, UKMT Intermediate Mathematical Challenge</b><span class="n">A perfect score</span></span></li>
-          <li><span class="yr">UKMT</span><span><b>Gold six times in UKMT Mathematical Challenges</b><span class="n">With olympiad qualification</span></span></li>
-          <li><span class="yr">UKMT</span><span><b>Highest in school, four times</b></span></li>
-          <li><span class="yr">2024</span><span><b>Silver, UKMT Hamilton Olympiad</b></span></li>
-          <li><span class="yr">2024</span><span><b>Merit, British Mathematical Olympiad Round 1</b></span></li>
-          <li><span class="yr">2023</span><span><b>Bronze, UKMT Cayley Olympiad</b></span></li>
-          <li><span class="yr">2021, 2022</span><span><b>Gold and Bronze, UKMT Junior Mathematical Olympiad</b></span></li>
-          <li><span class="yr">2025</span><span><b>1st place, Y11 Challenge ME</b></span></li>
-          <li><span class="yr">2023, 2025</span><span><b>1st place, Dubai Math Super League</b></span></li>
-        </ul>
-      </div>
-      <div>
-        <div class="ledger">
-          <h3>Computer science</h3>
-          <ul>
-            <li><span class="yr">2025</span><span><b>5th of 30 teams, Code Battle</b><span class="n">Representing Dubai College</span></span></li>
-            <li><span class="yr">2025</span><span><b>UAE InnovAIte Hackathon</b><span class="n">Built PlanIt</span></span></li>
-            <li><span class="yr">2024/25</span><span><b>Finals qualifier, American Computer Science League</b></span></li>
-            <li><span class="yr">2023</span><span><b>Overall winner, Dubai College Internal Hackathon</b></span></li>
-          </ul>
-        </div>
-        <div class="ledger">
-          <h3>School and other</h3>
-          <ul>
-            <li><span class="yr">2025</span><span><b>GCSEs: straight 9s</b><span class="n">Pearson Edexcel High Achiever Award; 194/200 in GCSE Music, the highest mark in the world</span></span></li>
-            <li><span class="yr">2023</span><span><b>Duke of Edinburgh's International Award, Bronze</b></span></li>
-          </ul>
-        </div>
-      </div>
-    
-    </details>
-  </div>
-</section>
+    <div class="sec-head"><span class="num">03</span><h2 id="research-h">Research</h2></div>
+    <div class="entries">
 
-<div class="torn"></div>
-
-<section class="band b-mist" id="epq" aria-labelledby="epq-h">
-  <div class="wrap">
-    <div class="feat">
-      <div class="feat-copy pop">
-        <span class="tag">Extended Project Qualification</span>
-        <h3 class="title" id="epq-h">The Gibbs phenomenon</h3>
-        <p class="lede">Cut a Fourier series off after <i class="math">N</i> terms and it overshoots every jump by about 9%, however large <i class="math">N</i> gets. My EPQ asks how well windowing reduces it.</p>
-        <div class="notes">
-          <div class="note"><b>≈ 9%</b><span>overshoot that never shrinks as <i>N</i> grows</span></div>
-          <div class="note dark"><b>3</b><span>windows compared, from rectangular to Hann</span></div>
-        </div>
-      </div>
-      <figure class="blue gibbs" style="margin:0" data-cur="Drag">
-        <canvas id="gibbs" width="800" height="450" aria-label="Partial Fourier sum of a square wave with the chosen window"></canvas>
-        <div class="controls">
-          <label for="gN">Terms <input id="gN" type="range" min="1" max="40" value="12"> <output id="gNo" class="math">12</output></label>
-          <div class="tabs" role="group" aria-label="Window">
-            <button type="button" data-w="rect" aria-pressed="true">Rectangular</button>
-            <button type="button" data-w="lanczos" aria-pressed="false">Lanczos</button>
-            <button type="button" data-w="hann" aria-pressed="false">Hann</button>
+      <article class="entry">
+        <div>
+          <div class="entry-top"><span class="tag">Research paper</span><span class="status">2026</span></div>
+          <h3>Maths achievement in UAE private schools: a multilevel analysis of PISA 2022</h3>
+          <div class="body">
+            <p>Dubai's private schools average 497 in PISA maths, among the highest-scoring regions in the world, while the UAE as a whole averages 431. I wanted to find out which factors explain the differences within that system.</p>
+            <p>I fitted five two-level hierarchical linear models in MLwiN, combining all plausible values with Rubin's rules and using PISA's sampling weights at both levels. Maths self-efficacy, immigrant status, maths anxiety and the school's average socio-economic status were the strongest predictors.</p>
           </div>
+          <div class="figs">
+            <div><b>10,668</b><span>students in 104 private schools</span></div>
+            <div><b>27%</b><span>of score variation lies between schools</span></div>
+          </div>
+          <div class="links"><a class="btn primary" href="papers/Hu_UAE_PISA_2022_Maths_Achievement.pdf" target="_blank" rel="noopener">Paper (PDF) <span class="arr">&#8599;</span></a></div>
+          <div class="chips"><span>MLwiN</span><span>Multilevel modelling</span><span>PISA 2022</span></div>
         </div>
-        <p class="gibbs-out"><span>Overshoot <b id="gOver">0</b> of the jump</span><span>10% to 90% rise <b id="gRise">0</b></span></p>
-        <figcaption class="blue-cap"><span>Fig. 1, square wave, partial sums</span></figcaption>
-      </figure>
-    </div>
-    <ol class="steps"><li><span>Question</span></li><li><span>Gibbs constant</span></li><li><span>Windows as weights</span></li><li><span>Overshoot vs width</span></li><li><span><b>Dissertation</b></span></li></ol>
-    <div class="meta-row">
-      <details class="more-story"><summary><i>+</i> More detail</summary>
-        <div class="story"><p>My question: to what extent do mathematical windowing techniques resolve the Gibbs phenomenon in the Fourier approximation of non-continuous signals?</p><p>I derived the Gibbs constant with help from an undergraduate thesis, then treated each window as a sequence of weights on the Fourier coefficients and measured two things: the overshoot, and how wide the jump becomes.</p><p>None of the windows did best on both. Reducing the overshoot always widened the transition, so the best window depends on the application.</p></div>
-      </details>
-      <div class="chips" aria-label="Tools"><span>Fourier series</span><span>Python</span><span>Signal processing</span><span>2025 to now</span></div>
+        <figure>
+          <div class="frame scroll-x">
+            <table class="data">
+              <thead><tr><th scope="col">Predictor</th><th scope="col" class="n">Estimate</th><th scope="col" class="n">S.E.</th></tr></thead>
+              <tbody>
+                <tr class="best"><td>School mean socio-economic status</td><td class="n">+50.13</td><td class="n">3.50</td></tr>
+                <tr><td>First-generation immigrant</td><td class="n">+31.12</td><td class="n">2.09</td></tr>
+                <tr><td>Maths self-efficacy</td><td class="n">+19.65</td><td class="n">1.06</td></tr>
+                <tr><td>Student socio-economic status</td><td class="n">+13.29</td><td class="n">1.86</td></tr>
+                <tr><td>Maths anxiety</td><td class="n">&minus;10.02</td><td class="n">0.88</td></tr>
+                <tr><td>Social connections</td><td class="n">&minus;10.73</td><td class="n">1.14</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption><b>Table 3.</b> Selected estimates from Model 2, in PISA maths points. All p &lt; .001.</figcaption>
+        </figure>
+      </article>
+
+      <article class="entry">
+        <div>
+          <div class="entry-top"><span class="tag">Research paper</span><span class="status">August 2026</span></div>
+          <h3>Random walks on lattices and graphs</h3>
+          <p class="venue">Mathematics programme, St Catharine's College, Cambridge</p>
+          <div class="body">
+            <p>How far a random walker gets from its start, whether it returns, and how long it takes to visit every node of a graph. On the line, the walker's position follows Pascal's triangle divided by powers of 2, and Stirling's approximation gives a return probability of about 1/&radic;(&pi;n). Those terms sum to infinity, so the walk is recurrent.</p>
+            <p>On the grid, a change to diagonal coordinates splits the walk into two independent one-dimensional walks, so the same argument applies. The paper then studies walks on finite k-regular graphs and counts non-intersecting walks with the Lindstr&ouml;m&ndash;Gessel&ndash;Viennot lemma.</p>
+          </div>
+          <div class="figs">
+            <div><b>1/&radic;(&pi;n)</b><span>approximate return probability after 2n steps on the line</span></div>
+            <div><b>17</b><span>pages, from the integers to k-regular graphs</span></div>
+          </div>
+          <div class="links"><a class="btn primary" href="papers/Random_Walk_on_Lattices_and_Graphs.pdf" target="_blank" rel="noopener">Paper (PDF) <span class="arr">&#8599;</span></a></div>
+          <div class="chips"><span>Probability</span><span>Stirling's approximation</span><span>LGV lemma</span></div>
+        </div>
+        <figure>
+          <div class="frame">
+            <svg viewBox="0 0 360 230" role="img" aria-label="The probabilities of a one-dimensional walker's position after 0 to 4 steps, which follow Pascal's triangle divided by powers of 2" style="background:#fff">
+              <g font-family="Source Serif 4, Georgia, serif" font-size="15" fill="#15181E" text-anchor="middle">
+                <text x="180" y="30">1</text>
+                <text x="150" y="70">&frac12;</text><text x="210" y="70">&frac12;</text>
+                <text x="120" y="110">&frac14;</text><text x="180" y="110">2&frasl;4</text><text x="240" y="110">&frac14;</text>
+                <text x="90" y="150">&#8539;</text><text x="150" y="150">3&frasl;8</text><text x="210" y="150">3&frasl;8</text><text x="270" y="150">&#8539;</text>
+                <text x="60" y="190">1&frasl;16</text><text x="120" y="190">4&frasl;16</text><text x="180" y="190" fill="#1D3A66" font-weight="600">6&frasl;16</text><text x="240" y="190">4&frasl;16</text><text x="300" y="190">1&frasl;16</text>
+              </g>
+              <g stroke="#B9B6AE" stroke-width="1">
+                <path d="M174 36 L156 58 M186 36 L204 58 M144 76 L126 98 M156 76 L174 98 M204 76 L186 98 M216 76 L234 98 M114 116 L96 138 M126 116 L144 138 M174 116 L156 138 M186 116 L204 138 M234 116 L216 138 M246 116 L264 138 M84 156 L66 178 M96 156 L114 178 M144 156 L126 178 M156 156 L174 178 M204 156 L186 178 M216 156 L234 178 M264 156 L246 178 M276 156 L294 178"/>
+              </g>
+              <text x="180" y="222" font-family="JetBrains Mono, monospace" font-size="10" fill="#767C88" text-anchor="middle">p&#8345;(i) = C(n, (n+i)/2) / 2&#8319;</text>
+            </svg>
+          </div>
+          <figcaption><b>Fig. 4.</b> Where a walker on the integers can be after up to four steps.</figcaption>
+        </figure>
+      </article>
+
+      <article class="entry">
+        <div>
+          <div class="entry-top"><span class="tag">Extended Project Qualification</span><span class="status">2025 to now</span></div>
+          <h3>Windowing and the Gibbs phenomenon</h3>
+          <div class="body">
+            <p>Cut a Fourier series off after N terms and it overshoots every jump by about 9%, however large N gets. My EPQ asks to what extent windowing techniques resolve the Gibbs phenomenon in the Fourier approximation of non-continuous signals.</p>
+            <p>I derived the Gibbs constant, then treated each window as a sequence of weights on the Fourier coefficients and measured the overshoot and the width of the jump. None of the windows did best on both, since reducing the overshoot always widened the transition.</p>
+          </div>
+          <div class="figs">
+            <div><b>&asymp; 9%</b><span>overshoot that does not shrink as N grows</span></div>
+            <div><b>3</b><span>windows compared, rectangular, Lanczos and Hann</span></div>
+          </div>
+          <div class="chips"><span>Fourier series</span><span>Python</span><span>Signal processing</span></div>
+        </div>
+        <figure class="gibbs">
+          <div class="frame">
+            <canvas id="gibbs" width="640" height="360" aria-label="Partial Fourier sum of a square wave with the chosen window"></canvas>
+            <div class="controls">
+              <label for="gN">Terms <input id="gN" type="range" min="1" max="40" value="12"> <output id="gNo">12</output></label>
+              <div class="seg" role="group" aria-label="Window">
+                <button type="button" data-w="rect" aria-pressed="true">Rectangular</button>
+                <button type="button" data-w="lanczos" aria-pressed="false">Lanczos</button>
+                <button type="button" data-w="hann" aria-pressed="false">Hann</button>
+              </div>
+            </div>
+            <p class="readout"><span>Overshoot <b id="gOver">0</b> of the jump</span><span>10% to 90% rise <b id="gRise">0</b></span></p>
+          </div>
+          <figcaption><b>Fig. 1.</b> Partial sums of a square wave under each window.</figcaption>
+        </figure>
+      </article>
+
+      <article class="entry">
+        <div>
+          <div class="entry-top"><span class="tag">XLAB modelling programme, Shenzhen</span><span class="status">December 2025</span></div>
+          <h3>Denoising signals with Fourier transforms</h3>
+          <div class="body">
+            <p>A test signal of 50, 120 and 200 Hz sine waves was buried in white noise and cleaned in the frequency domain, by taking the FFT, filtering and inverting. I compared four filters by signal-to-noise ratio and mean squared error.</p>
+            <p>The adaptive filter sets its band from the peaks it detects and gave the best signal-to-noise ratio and the lowest error. The pipeline ran in milliseconds per signal, fast enough for real-time use.</p>
+          </div>
+          <div class="figs">
+            <div><b>17.3 dB</b><span>best signal-to-noise ratio, adaptive band-pass</span></div>
+            <div><b>4</b><span>filters compared</span></div>
+          </div>
+          <div class="chips"><span>Python</span><span>NumPy</span><span>SciPy</span></div>
+        </div>
+        <figure>
+          <div class="frame"><button class="shot" type="button" data-zoom="media/xlab-spectra.webp" aria-label="Enlarge the signal and spectrum figure"><img src="media/xlab-spectra-800.webp" width="1600" height="337" loading="lazy" alt="The clean and noisy test signals over 0.1 seconds, and their spectra with peaks at 50, 120 and 200 Hz"></button></div>
+          <div class="frame scroll-x" style="margin-top:.8rem">
+            <table class="data">
+              <thead><tr><th scope="col">Filter</th><th scope="col">Band</th><th scope="col" class="n">SNR (dB)</th><th scope="col" class="n">MSE</th></tr></thead>
+              <tbody>
+                <tr><td>Low-pass</td><td>0 to 150 Hz</td><td class="n">14.2</td><td class="n">0.038</td></tr>
+                <tr><td>High-pass</td><td>above 100 Hz</td><td class="n">9.5</td><td class="n">0.186</td></tr>
+                <tr><td>Band-pass</td><td>80 to 220 Hz</td><td class="n">16.1</td><td class="n">0.025</td></tr>
+                <tr class="best"><td>Adaptive band-pass</td><td>42 to 230 Hz</td><td class="n">17.3</td><td class="n">0.019</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption><b>Fig. 2.</b> The signal and its spectrum before and after noise, and the four filters compared.</figcaption>
+        </figure>
+      </article>
+
     </div>
   </div>
 </section>
 
-<div class="torn"></div>
-
-<section class="band b-paper" id="pisa" aria-labelledby="pisa-h">
+<section class="section tint" id="book" aria-labelledby="book-h">
   <div class="wrap">
-    <div class="feat flip">
-      <div class="feat-copy pop">
-        <span class="tag velvet">Research paper, 2026</span>
-        <h3 class="title" id="pisa-h">Maths achievement in UAE private schools</h3>
-        <p class="lede">A multilevel analysis of PISA 2022 data at student and school level.</p>
-        <div class="notes">
-          <div class="note mist"><b>10,668</b><span>students in 104 private schools</span></div>
-          <div class="note"><b>27%</b><span>of score variation lies between schools</span></div>
+    <div class="sec-head"><span class="num">04</span><h2 id="book-h">Book</h2></div>
+    <div class="book">
+      <div class="cover"><img src="media/book-front.webp" width="778" height="1116" loading="lazy" alt="Front cover of Beyond the Incenter: A Modern Collection on Olympiad Geometry, by Kevin Hu, 2026 edition"></div>
+      <div>
+        <span class="tag">2026 edition</span>
+        <h3 style="margin-top:.6rem">Beyond the Incenter</h3>
+        <p class="subt">A Modern Collection on Olympiad Geometry</p>
+        <div class="body">
+          <p>A collection of more than 100 olympiad geometry problems with commentary, in seven chapters and nearly 180 diagrams, all typeset in LaTeX.</p>
+          <p>The chapters are Angle Chasing, The Five Centres, Power of a Point and Radical Axis, Cross Ratios, Complete Quadrilaterals, Geometric Transformations and Trigonometric Methods. Many problems are solved in more than one way, so that synthetic methods can be compared with coordinate and trigonometric ones.</p>
         </div>
-        <div class="links" style="margin-top:1rem"><a class="pill solid mag" href="papers/Hu_UAE_PISA_2022_Maths_Achievement.pdf" target="_blank" rel="noopener" data-cur="Read">Read the paper <span class="arr">↗</span></a></div>
+        <div class="figs" style="max-width:34rem">
+          <div><b>100+</b><span>problems with commentary</span></div>
+          <div><b>7</b><span>chapters</span></div>
+          <div><b>~180</b><span>diagrams</span></div>
+        </div>
+        <div class="links">
+          <a class="btn primary" href="https://www.amazon.co.uk/dp/B0HCDN9VFL" target="_blank" rel="noopener">Amazon <span class="arr">&#8599;</span></a>
+          <a class="btn" href="https://kevinvariant08.github.io/cross-ratios.pdf" target="_blank" rel="noopener">Sample chapter (PDF) <span class="arr">&#8599;</span></a>
+        </div>
       </div>
-      <figure class="blue" style="margin:0;--r:1deg">
-        <div class="scroll-x">
-          <table>
-            <caption class="sr">Selected estimates, Model 2, in PISA maths points</caption>
-            <thead><tr><th scope="col">Predictor</th><th scope="col">Estimate</th><th scope="col">S.E.</th></tr></thead>
+    </div>
+    <div class="plates" aria-label="Diagrams from the book">
+      <figure><button type="button" data-zoom aria-label="Enlarge"><img src="media/bti/angle-chasing-0.svg" width="600" height="500" loading="lazy" alt="Two intersecting circumcircles with tangent lines and a dotted perpendicular, for IMO 2015 Problem 4"></button><figcaption><span class="mono">Angle Chasing</span>IMO 2015, Problem 4</figcaption></figure>
+      <figure><button type="button" data-zoom aria-label="Enlarge"><img src="media/bti/the-five-centers-bmo2-2014-p4.svg" width="600" height="500" loading="lazy" alt="A triangle in its circumcircle with an interior point P and the circumcentres of the triangles through P, for BMO2 2014 Problem 4"></button><figcaption><span class="mono">The Five Centres</span>BMO Round 2 2014, Problem 4</figcaption></figure>
+      <figure><button type="button" data-zoom aria-label="Enlarge"><img src="media/bti/power-of-a-point-and-radical-axis-0.svg" width="600" height="500" loading="lazy" alt="A right-angled triangle with three intersecting circles and their radical axes, for IMO 2012 Problem 5"></button><figcaption><span class="mono">Power of a Point</span>IMO 2012, Problem 5</figcaption></figure>
+      <figure><button type="button" data-zoom aria-label="Enlarge"><img src="media/bti/cross-ratios-0.svg" width="600" height="500" loading="lazy" alt="Sawayama's lemma: a circle tangent to the circumcircle and to BC, whose chord of tangency passes through two incentres"></button><figcaption><span class="mono">Cross Ratios</span>Sawayama's lemma</figcaption></figure>
+      <figure><button type="button" data-zoom aria-label="Enlarge"><img src="media/bti/cross-ratios-1.svg" width="600" height="500" loading="lazy" alt="A triangle with harmonic divisions along a line through concurrent cevians, for CGMO 2018 Problem 8"></button><figcaption><span class="mono">Cross Ratios</span>CGMO 2018, Problem 8</figcaption></figure>
+      <figure><button type="button" data-zoom aria-label="Enlarge"><img src="media/bti/complete-quadrilaterals-0.svg" width="600" height="500" loading="lazy" alt="Several dashed circles through the vertices of a complete quadrilateral, for USAMO 2006 Problem 6"></button><figcaption><span class="mono">Complete Quadrilaterals</span>USAMO 2006, Problem 6</figcaption></figure>
+      <figure><button type="button" data-zoom aria-label="Enlarge"><img src="media/bti/geometric-transformations-0.svg" width="600" height="500" loading="lazy" alt="A triangle with its incircle and two shaded triangles reflected into red and green circles, for IMO 2024 Problem 4"></button><figcaption><span class="mono">Transformations</span>IMO 2024, Problem 4</figcaption></figure>
+      <figure><button type="button" data-zoom aria-label="Enlarge"><img src="media/bti/trigonometric-methods-1.svg" width="600" height="500" loading="lazy" alt="A circle on diameter AB with two dashed circles and bisector lines, for Vietnam TST 2009 Problem 5"></button><figcaption><span class="mono">Trigonometric Methods</span>Vietnam TST 2009, Problem 5</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="olympiads" aria-labelledby="oly-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">05</span><h2 id="oly-h">Olympiads and competitions</h2><p>UKMT, the British Mathematical Olympiad and the AMC series. Rankings are as reported by each competition.</p></div>
+    <div class="ledger scroll-x">
+      <table class="data stack">
+        <thead><tr><th scope="col">Year</th><th scope="col">Competition</th><th scope="col">Result</th><th scope="col">Note</th></tr></thead>
+        <tbody>
+          <tr><td>2026</td><td class="wide">British Mathematical Olympiad Round 2</td><td class="res">Merit</td><td class="note">Highest in year, global top 50</td></tr>
+          <tr><td>2026</td><td class="wide">AIME II</td><td class="res">11/15</td><td class="note">Top 8%</td></tr>
+          <tr><td>2026</td><td class="wide">AMC 12B</td><td class="res">Distinction</td><td class="note">Honor Roll of Distinction, AIME qualification</td></tr>
+          <tr><td>2026</td><td class="wide">Senior ISMTF</td><td class="res">Bronze</td><td class="note"></td></tr>
+          <tr><td>2025</td><td class="wide">British Mathematical Olympiad Round 1</td><td class="res">Silver</td><td class="note">2nd highest in Asia, highest in school, global top 40</td></tr>
+          <tr><td>2025</td><td class="wide">UKMT Maclaurin Olympiad</td><td class="res">Gold</td><td class="note">Global top 20</td></tr>
+          <tr><td>2024, 2025</td><td class="wide">UKMT Senior Mathematical Challenge</td><td class="res">125/125</td><td class="note">A perfect score in both years</td></tr>
+          <tr><td>2024</td><td class="wide">UKMT Hamilton Olympiad</td><td class="res">Silver</td><td class="note"></td></tr>
+          <tr><td>2024</td><td class="wide">British Mathematical Olympiad Round 1</td><td class="res">Merit</td><td class="note"></td></tr>
+          <tr><td>2023</td><td class="wide">UKMT Cayley Olympiad</td><td class="res">Bronze</td><td class="note"></td></tr>
+          <tr><td>2021, 2022</td><td class="wide">UKMT Junior Mathematical Olympiad</td><td class="res">Gold, Bronze</td><td class="note"></td></tr>
+          <tr><td>UKMT</td><td class="wide">Intermediate Mathematical Challenge</td><td class="res">135/135</td><td class="note">A perfect score</td></tr>
+          <tr><td>UKMT</td><td class="wide">Mathematical Challenges</td><td class="res">Gold &times;6</td><td class="note">With olympiad qualification. Highest in school four times</td></tr>
+          <tr><td>2025</td><td class="wide">Y11 Challenge ME</td><td class="res">1st</td><td class="note"></td></tr>
+          <tr><td>2023, 2025</td><td class="wide">Dubai Math Super League</td><td class="res">1st</td><td class="note"></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="two-col" style="margin-top:1.4rem">
+      <div>
+        <h3 class="sub" style="margin-top:1rem">Computer science</h3>
+        <div class="ledger scroll-x">
+          <table class="data">
             <tbody>
-              <tr class="best"><td>School mean socio-economic status</td><td class="n">+50.13</td><td class="n">3.50</td></tr>
-              <tr><td>First-generation immigrant</td><td class="n">+31.12</td><td class="n">2.09</td></tr>
-              <tr><td>Maths self-efficacy</td><td class="n">+19.65</td><td class="n">1.06</td></tr>
-              <tr><td>Student socio-economic status</td><td class="n">+13.29</td><td class="n">1.86</td></tr>
-              <tr><td>Maths anxiety</td><td class="n">−10.02</td><td class="n">0.88</td></tr>
-              <tr><td>Social connections</td><td class="n">−10.73</td><td class="n">1.14</td></tr>
+              <tr><td>2025</td><td>Code Battle, representing Dubai College</td><td class="res">5th of 30</td></tr>
+              <tr><td>2025</td><td>UAE InnovAIte Hackathon, where I built PlanIt</td><td class="res"></td></tr>
+              <tr><td>2024/25</td><td>American Computer Science League</td><td class="res">Finals qualifier</td></tr>
+              <tr><td>2023</td><td>Dubai College Internal Hackathon</td><td class="res">Winner</td></tr>
             </tbody>
           </table>
         </div>
-        <figcaption class="blue-cap"><span>Table 3, Model 2, PISA maths points</span><span>All p &lt; .001</span></figcaption>
-      </figure>
-    </div>
-    <ol class="steps"><li><span>Question</span></li><li><span>PISA 2022 data</span></li><li><span>Two-level models</span></li><li><span>Rubin's rules</span></li><li><span><b>Paper</b></span></li></ol>
-    <div class="meta-row">
-      <details class="more-story"><summary><i>+</i> More detail</summary>
-        <div class="story"><p>Dubai's private schools average 497 in PISA maths, among the highest-scoring regions in the world, while the UAE as a whole averages 431. I wanted to find out which factors explain the differences within that system.</p><p>I fitted five two-level hierarchical linear models in MLwiN, combining all plausible values with Rubin's rules and using PISA's sampling weights at both levels.</p><p>Maths self-efficacy, immigrant status, maths anxiety and the school's average socio-economic status were the strongest predictors. The socio-economic gradient is steeper for first-generation immigrants, and anxiety hurts more in more advantaged schools.</p></div>
-      </details>
-      <div class="chips" aria-label="Tools"><span>MLwiN</span><span>Multilevel modelling</span><span>PISA 2022</span></div>
-    </div>
-  </div>
-</section>
-
-<div class="torn"></div>
-
-<section class="band b-deep" id="xlab" aria-labelledby="xlab-h">
-  <div class="wrap">
-    <div class="feat">
-      <div class="feat-copy pop">
-        <span class="tag">XLAB modelling programme, Shenzhen</span>
-        <h3 class="title" id="xlab-h">Denoising signals with Fourier transforms</h3>
-        <p class="lede soft">A test signal of 50, 120 and 200 Hz sine waves, buried in white noise and cleaned in the frequency domain: FFT, filter, inverse FFT.</p>
-        <div class="notes">
-          <div class="note"><b>17.3 dB</b><span>best signal-to-noise, adaptive band-pass</span></div>
-          <div class="note mist"><b>4</b><span>filters compared</span></div>
-        </div>
       </div>
-      <div style="display:grid;gap:1.6rem">
-        <figure class="print" style="--r:-1.5deg">
-          <button class="zoom" type="button" data-cur="View"><img src="media/xlab-spectra-800.webp" srcset="media/xlab-spectra-800.webp 800w, media/xlab-spectra.webp 1600w" sizes="(max-width: 900px) 92vw, 40rem" width="1600" height="337" loading="lazy" alt="The clean and noisy test signals over 0.1 seconds, and their spectra with peaks at 50, 120 and 200 Hz"></button>
-          <figcaption>The signal, then its spectrum before and after noise</figcaption>
-        </figure>
-        <figure class="blue" style="margin:0;--r:1deg">
-          <div class="scroll-x"><table>
-            <thead><tr><th scope="col">Filter</th><th scope="col">Band</th><th scope="col">SNR (dB)</th><th scope="col">MSE</th></tr></thead>
-            <tbody>
-              <tr><td>Low-pass</td><td class="n">0 to 150 Hz</td><td class="n">14.2</td><td class="n">0.038</td></tr>
-              <tr><td>High-pass</td><td class="n">above 100 Hz</td><td class="n">9.5</td><td class="n">0.186</td></tr>
-              <tr><td>Band-pass</td><td class="n">80 to 220 Hz</td><td class="n">16.1</td><td class="n">0.025</td></tr>
-              <tr class="best"><td>Adaptive band-pass</td><td class="n">42 to 230 Hz</td><td class="n">17.3</td><td class="n">0.019</td></tr>
-            </tbody>
-          </table></div>
-        </figure>
-      </div>
-    </div>
-    <ol class="steps"><li><span>Signal</span></li><li><span>Noise</span></li><li><span>FFT</span></li><li><span>Filter</span></li><li><span>Inverse FFT</span></li><li><span><b>Compare SNR</b></span></li></ol>
-    <div class="meta-row">
-      <p class="soft" style="max-width:40rem">The adaptive filter sets its band from the peaks it detects and gave the best signal-to-noise ratio and lowest error. The pipeline ran in milliseconds per signal, fast enough for real-time use. December 2025.</p>
-      <div class="chips"><span>Python</span><span>NumPy</span><span>SciPy</span></div>
-    </div>
-  </div>
-</section>
-
-<div class="torn"></div>
-
-<section class="band b-mist" id="random-walks" aria-labelledby="rw-h">
-  <div class="wrap">
-    <div class="feat flip">
-      <div class="feat-copy pop">
-        <span class="tag">St Catharine's College, Cambridge, August 2026</span>
-        <h3 class="title" id="rw-h">Random walks on lattices and graphs</h3>
-        <p class="lede">A research paper from the mathematics programme at St Catharine's: how far a random walker gets from its start, whether it returns, and how long it takes to visit every node of a graph.</p>
-        <div class="notes">
-          <div class="note"><b>1/√(πn)</b><span>roughly the chance a 1D walker is home after 2n steps</span></div>
-          <div class="note dark"><b>17</b><span>pages, from ℤ to k-regular graphs</span></div>
-        </div>
-        <div class="links" style="margin-top:1rem"><a class="pill solid mag" href="papers/Random_Walk_on_Lattices_and_Graphs.pdf" target="_blank" rel="noopener" data-cur="Read">Read the paper <span class="arr">↗</span></a></div>
-      </div>
-      <figure class="blue" style="margin:0;--r:-1deg">
-        <svg viewBox="0 0 360 230" class="pascal" role="img" aria-label="The probabilities of a one-dimensional walker's position after 0 to 4 steps, which follow Pascal's triangle divided by powers of 2">
-          <g font-family="STIX Two Text, serif" font-size="15" fill="#E6F1F7" text-anchor="middle">
-            <text x="180" y="30">1</text>
-            <text x="150" y="70">½</text><text x="210" y="70">½</text>
-            <text x="120" y="110">¼</text><text x="180" y="110">2⁄4</text><text x="240" y="110">¼</text>
-            <text x="90" y="150">⅛</text><text x="150" y="150">3⁄8</text><text x="210" y="150">3⁄8</text><text x="270" y="150">⅛</text>
-            <text x="60" y="190">1⁄16</text><text x="120" y="190">4⁄16</text><text x="180" y="190" fill="#F2D58A" font-weight="600">6⁄16</text><text x="240" y="190">4⁄16</text><text x="300" y="190">1⁄16</text>
-          </g>
-          <g stroke="#E6F1F7" stroke-opacity=".35" stroke-width="1">
-            <path d="M174 36 L156 58 M186 36 L204 58 M144 76 L126 98 M156 76 L174 98 M204 76 L186 98 M216 76 L234 98 M114 116 L96 138 M126 116 L144 138 M174 116 L156 138 M186 116 L204 138 M234 116 L216 138 M246 116 L264 138 M84 156 L66 178 M96 156 L114 178 M144 156 L126 178 M156 156 L174 178 M204 156 L186 178 M216 156 L234 178 M264 156 L246 178 M276 156 L294 178"/>
-          </g>
-          <text x="180" y="222" font-family="JetBrains Mono, monospace" font-size="10" fill="#A9C9DA" text-anchor="middle">p&#8345;(i) = C(n, (n+i)/2) / 2&#8319;</text>
-        </svg>
-        <figcaption class="blue-cap"><span>Fig. 4, where a walker on ℤ can be</span><span>Pascal's triangle over 2&#8319;</span></figcaption>
-      </figure>
-    </div>
-    <ol class="steps"><li><span>Walk on ℤ</span></li><li><span>Walk on ℤ²</span></li><li><span>k-regular graphs</span></li><li><span>Variations</span></li><li><span><b>Paper</b></span></li></ol>
-    <div class="meta-row">
-      <details class="more-story"><summary><i>+</i> Summary</summary>
-        <div class="story"><p>On the line ℤ, the walker's position follows Pascal's triangle divided by powers of 2, its variance grows linearly with the number of steps, and Stirling's approximation gives a return probability of about 1/√(πn). Those terms sum to infinity, so the walk is recurrent: it comes back to the start.</p><p>On the grid ℤ², a change to diagonal coordinates splits the walk into two independent one-dimensional walks, and the same argument shows it is recurrent too. The paper then studies walks on finite k-regular graphs, including how long it takes to visit every node, and ends with variations closer to real life, including counting non-intersecting walks with the Lindström–Gessel–Viennot lemma.</p></div>
-      </details>
-      <div class="chips"><span>Probability</span><span>Stirling's approximation</span><span>LGV lemma</span><span>Cambridge, 2026</span></div>
-    </div>
-  </div>
-</section>
-
-<div class="torn"></div>
-
-<section class="band b-navy" id="book" aria-labelledby="book-h">
-  <div class="wrap feat">
-    <figure class="print pop" style="--r:-3deg;max-width:340px;justify-self:center;padding-bottom:.7rem">
-      <img src="media/book-front.webp" width="778" height="1116" loading="lazy" alt="Front cover of Beyond the Incenter: A Modern Collection on Olympiad Geometry, by Kevin Hu, 2026 edition">
-    </figure>
-    <div class="feat-copy pop">
-      <span class="tag">Book</span>
-      <h2 class="title" id="book-h"><i style="font-weight:500">Beyond the Incenter</i></h2>
-      <p class="lede soft">A Modern Collection on Olympiad Geometry. 2026 edition.</p>
-      <div class="notes">
-        <div class="note"><b>100+</b><span>olympiad geometry problems with commentary</span></div>
-        <div class="note mist"><b>7</b><span>chapters and nearly 180 diagrams, all in LaTeX</span></div>
-      </div>
-      <p style="margin-top:1rem;max-width:36rem">It covers the triangle's five centres, cross ratios, radical axes, projective geometry and spiral similarity. Many problems are solved in more than one way, so synthetic methods can be compared with coordinate and trigonometric ones.</p>
-      <p class="hand" style="font-size:1.35rem;color:var(--gold);max-width:32rem;line-height:1.3">At a school of over a thousand students, I found three people who knew Menelaus's theorem.</p>
-      <div class="links"><a class="pill solid mag" href="https://www.amazon.co.uk/dp/B0HCDN9VFL" target="_blank" rel="noopener" data-cur="Buy">Buy on Amazon <span class="arr">↗</span></a><a class="pill mag" href="https://kevinvariant08.github.io/cross-ratios.pdf" target="_blank" rel="noopener" data-cur="Read">Sample chapter <span class="arr">↗</span></a></div>
-    </div>
-  </div>
-  <div class="wrap">
-    <h3 class="plates-title">From the book</h3>
-    <div class="chapters pop" role="tablist" aria-label="Chapters of Beyond the Incenter">
-      <button type="button" role="tab" id="tab-angle-chasing" aria-controls="panel-angle-chasing" aria-selected="false" tabindex="-1">Angle Chasing</button>
-      <button type="button" role="tab" id="tab-five-centres" aria-controls="panel-five-centres" aria-selected="false" tabindex="-1">The Five Centres</button>
-      <button type="button" role="tab" id="tab-power-of-a-point" aria-controls="panel-power-of-a-point" aria-selected="false" tabindex="-1">Power of a Point and Radical Axis</button>
-      <button type="button" role="tab" id="tab-cross-ratios" aria-controls="panel-cross-ratios" aria-selected="true" tabindex="0">Cross Ratios</button>
-      <button type="button" role="tab" id="tab-complete-quadrilaterals" aria-controls="panel-complete-quadrilaterals" aria-selected="false" tabindex="-1">Complete Quadrilaterals</button>
-      <button type="button" role="tab" id="tab-transformations" aria-controls="panel-transformations" aria-selected="false" tabindex="-1">Geometric Transformations</button>
-      <button type="button" role="tab" id="tab-trigonometry" aria-controls="panel-trigonometry" aria-selected="false" tabindex="-1">Trigonometric Methods</button>
-    </div>
-      <div class="plates" role="tabpanel" id="panel-angle-chasing" aria-labelledby="tab-angle-chasing" hidden>
-        <figure class="print plate" style="--r:-1.4deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/angle-chasing-0.svg" width="600" height="500" loading="lazy" alt="Two intersecting circumcircles with tangent lines and a dotted perpendicular, for IMO 2015 Problem 4"></button><figcaption>IMO 2015, Problem 4</figcaption></figure>
-        <figure class="print plate" style="--r:1.2deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/angle-chasing-2.svg" width="600" height="500" loading="lazy" alt="A cyclic configuration with two circles and many chords, for IMO Shortlist 2025 G3"></button><figcaption>IMO Shortlist 2025, G3</figcaption></figure>
-      </div>
-      <div class="plates" role="tabpanel" id="panel-five-centres" aria-labelledby="tab-five-centres" hidden>
-        <figure class="print plate" style="--r:-1.4deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/the-five-centers-1.svg" width="600" height="500" loading="lazy" alt="A right-angled triangle split by its altitude, with the incircles of all three triangles and their circumcircles"></button><figcaption>Three incircles in a right-angled triangle</figcaption></figure>
-        <figure class="print plate" style="--r:1.2deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/the-five-centers-bmo2-2014-p4.svg" width="600" height="500" loading="lazy" alt="A triangle ABC in its circumcircle with an interior point P, the second intersections A', B', C' and the circumcentres of the triangles through P, joined by red, blue and green lines, for BMO2 2014 Problem 4"></button><figcaption>BMO Round 2 2014, Problem 4</figcaption></figure>
-      </div>
-      <div class="plates" role="tabpanel" id="panel-power-of-a-point" aria-labelledby="tab-power-of-a-point" hidden>
-        <figure class="print plate" style="--r:-1.4deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/power-of-a-point-and-radical-axis-0.svg" width="600" height="500" loading="lazy" alt="A right-angled triangle with three intersecting circles and their radical axes, for IMO 2012 Problem 5"></button><figcaption>IMO 2012, Problem 5</figcaption></figure>
-        <figure class="print plate" style="--r:1.2deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/power-of-a-point-and-radical-axis-1.svg" width="600" height="500" loading="lazy" alt="A triangle in its circumcircle with three coloured circles meeting at a radical centre"></button><figcaption>Radical axes of three circles</figcaption></figure>
-      </div>
-      <div class="plates" role="tabpanel" id="panel-cross-ratios" aria-labelledby="tab-cross-ratios">
-        <figure class="print plate" style="--r:-1.4deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/cross-ratios-0.svg" width="600" height="500" loading="lazy" alt="Sawayama&#x27;s lemma: a circle tangent to the circumcircle and to BC, whose chord of tangency passes through two incentres"></button><figcaption>Sawayama&#x27;s lemma</figcaption></figure>
-        <figure class="print plate" style="--r:1.2deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/cross-ratios-1.svg" width="600" height="500" loading="lazy" alt="A triangle with harmonic divisions along a line through many concurrent cevians, for CGMO 2018 Problem 8"></button><figcaption>CGMO 2018, Problem 8</figcaption></figure>
-      </div>
-      <div class="plates" role="tabpanel" id="panel-complete-quadrilaterals" aria-labelledby="tab-complete-quadrilaterals" hidden>
-        <figure class="print plate" style="--r:-1.4deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/complete-quadrilaterals-0.svg" width="600" height="500" loading="lazy" alt="Several dashed circles through the vertices of a complete quadrilateral, for USAMO 2006 Problem 6"></button><figcaption>USAMO 2006, Problem 6</figcaption></figure>
-        <figure class="print plate" style="--r:1.2deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/complete-quadrilaterals-3.svg" width="600" height="500" loading="lazy" alt="A cyclic quadrilateral with a moving point P and five coloured circles, from the locus problem in Complete Quadrilaterals"></button><figcaption>A moving point on the circumcircle</figcaption></figure>
-      </div>
-      <div class="plates" role="tabpanel" id="panel-transformations" aria-labelledby="tab-transformations" hidden>
-        <figure class="print plate" style="--r:-1.4deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/geometric-transformations-0.svg" width="600" height="500" loading="lazy" alt="A triangle with its incircle and two shaded triangles reflected into red and green circles, for IMO 2024 Problem 4"></button><figcaption>IMO 2024, Problem 4</figcaption></figure>
-        <figure class="print plate" style="--r:1.2deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/geometric-transformations-2.svg" width="600" height="500" loading="lazy" alt="A triangle with nested dashed circles and many cevians, for Serbian MO 2013 Problem 3"></button><figcaption>Serbian MO 2013, Problem 3</figcaption></figure>
-      </div>
-      <div class="plates" role="tabpanel" id="panel-trigonometry" aria-labelledby="tab-trigonometry" hidden>
-        <figure class="print plate" style="--r:-1.4deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/trigonometric-methods-0.svg" width="600" height="500" loading="lazy" alt="An acute triangle with an inscribed equilateral triangle and two dashed circles"></button><figcaption>The smallest inscribed equilateral triangle</figcaption></figure>
-        <figure class="print plate" style="--r:1.2deg"><button class="zoom" type="button" data-cur="View"><img src="media/bti/trigonometric-methods-1.svg" width="600" height="500" loading="lazy" alt="A circle on diameter AB with two dashed circles and bisector lines, for Vietnam TST 2009 Problem 5"></button><figcaption>Vietnam TST 2009, Problem 5</figcaption></figure>
-      </div>
-  </div>
-</section>
-
-<div class="torn"></div>
-
-<section class="band b-paper" id="writing" aria-labelledby="wr-h">
-  <div class="wrap">
-    <div class="feat">
-      <div class="feat-copy pop">
-        <span class="tag velvet">Maths Society magazine</span>
-        <h2 class="title" id="wr-h">The legendary 12&#8209;coin problem</h2>
-        <p class="lede">Twelve coins, at most one fake, a balance and three weighings. My article solves it twice: by minimax casework, then with a 3 × 12 matrix.</p>
-        <p class="soft" style="max-width:34rem">Each row is a weighing: −1 is the left pan, 1 the right, 0 off the scale. If no column is zero, no two columns are equal or opposite, and each row sums to zero, the three readings point at exactly one coin.</p>
-      </div>
-      <div class="blue lab" id="lab" style="--r:.8deg">
-        <div class="lab-row">
-          <div class="tabs" role="group" aria-label="The fake coin is"><button type="button" data-k="1" aria-pressed="true">Heavier</button><button type="button" data-k="-1" aria-pressed="false">Lighter</button></div>
-          <button type="button" class="toggle" id="noFake" aria-pressed="false">No fake</button>
-        </div>
-        <div class="coins" id="coins" role="group" aria-label="Choose the fake coin"></div>
-        <div class="lab-out"><div class="scales" id="scales"></div><div class="scroll-x"><table class="matrix" id="matrix" aria-label="Weighing matrix"></table></div></div>
-        <p class="verdict" id="verdict" aria-live="polite"></p>
-        <p class="blue-cap"><span>Fig. 2, the weighing matrix from my article</span></p>
-      </div>
-    </div>
-    <h3 class="title" id="solutions" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-top:clamp(4rem,8vw,6rem)">Competition solutions</h3>
-    <div class="cards">
-      <a class="card" href="kmo.html" data-cur="Open"><span class="k">Solutions</span><h3>Korean Mathematical Olympiad, Round 2</h3><p>Original solutions to past papers, translated from the Korean, with MOHS ratings.</p><span class="go">Open &#8594;</span></a>
-      <a class="card" href="solutions/BMO1_2026_Solutions.pdf" target="_blank" rel="noopener" data-cur="Read"><span class="k">Solutions</span><h3>British Mathematical Olympiad Round 1, 2026</h3><p>All six problems, with tkz-euclide diagrams for the geometry.</p><span class="go">Read ↗</span></a>
-      <a class="card" href="solutions/RMO_2026_Solutions.pdf" target="_blank" rel="noopener" data-cur="Read"><span class="k">Solutions</span><h3>Regional Mathematical Olympiad 2026 (India)</h3><p>All six problems of the paper sat on 15 November.</p><span class="go">Read ↗</span></a>
-      <a class="card" href="solutions/UKMT_SMC_2026_Solutions.pdf" target="_blank" rel="noopener" data-cur="Read"><span class="k">Solutions</span><h3>UKMT Senior Mathematical Challenge 2026</h3><p>All 25 problems, diagrams redrawn in tkz-euclide.</p><span class="go">Read ↗</span></a>
-      <a class="card" href="solutions/AMC12B_2026_Solutions.pdf" target="_blank" rel="noopener" data-cur="Read"><span class="k">Solutions</span><h3>AMC 12B 2026</h3><p>All 25 problems, with diagrams where a figure helps.</p><span class="go">Read ↗</span></a>
-      <a class="card" href="solutions/PC.pdf" target="_blank" rel="noopener" data-cur="Read"><span class="k">Solutions</span><h3>Purple Comet! Math Meet 2026</h3><p>All 30 High School problems with remarks.</p><span class="go">Read ↗</span></a>
-      <a class="card" href="solutions/ISL_2025_sol.pdf" target="_blank" rel="noopener" data-cur="Read"><span class="k">Solutions</span><h3>IMO Shortlist 2025, G1 to G3</h3><p>The first three geometry problems.</p><span class="go">Read ↗</span></a>
-      <a class="card" href="solutions/EGMO_2024_Solutions.pdf" target="_blank" rel="noopener" data-cur="Read"><span class="k">Solutions</span><h3>European Girls' Mathematical Olympiad 2024</h3><p>All six problems, with MOHS ratings.</p><span class="go">Read ↗</span></a>
-      <a class="card" href="solutions/PUMaC_Geometry_Solutions.pdf" target="_blank" rel="noopener" data-cur="Read"><span class="k">Solutions</span><h3>PUMaC Individual Finals, geometry</h3><p>Six proof-based geometry problems from Division A, 2013 to 2025.</p><span class="go">Read ↗</span></a>
-      <a class="card" href="solutions/BMO2_2011_Sol.pdf" target="_blank" rel="noopener" data-cur="Read"><span class="k">Solutions</span><h3>BMO Round 2, 2011</h3><p>Solutions and insights for all four problems.</p><span class="go">Read ↗</span></a>
-    </div>
-    <h3 class="title" style="font-size:clamp(1.8rem,3.6vw,2.8rem);margin-top:clamp(4rem,8vw,6rem)">More writing</h3>
-    <div class="cards">
-      <a class="card" href="https://kevinvariant.com/Mock_BMO.pdf" target="_blank" rel="noopener" data-cur="Read"><span class="k">Original mock</span><h3>Kevin's Mathematical Olympiad</h3><p>A BMO1-style paper I wrote, with solutions on Kevinvariant.</p><span class="go">Read ↗</span></a>
-      <a class="card" href="https://kevinvariant.com/Hu_Collection_Part_1.pdf" target="_blank" rel="noopener" data-cur="Read"><span class="k">Problem sets</span><h3>The HU Collection</h3><p>Invariants, symmetry and combinatorial processes, in two parts.</p><span class="go">Read ↗</span></a>
-    </div>
-  </div>
-</section>
-
-<div class="torn"></div>
-
-<section class="band b-wine chapter" id="music" aria-labelledby="music-h">
-  <div class="wrap chapter-grid">
-    <div class="chapter-copy pop">
-      <p class="part">Part two</p>
-      <h2 class="chapter-title" id="music-h">Music</h2>
-      <p class="lede soft">I have played the piano since I was three. My ARSM diploma scored 49/50, among the highest recorded ARSM scores globally, and my 194/200 in GCSE Music was the highest mark in the world. I have won prizes in four countries, and I also compose.</p>
-      <nav class="jump" aria-label="Music">
-        <a class="pill mag" href="#piano">Recordings</a><a class="pill mag" href="#awards">Prizes</a><a class="pill mag" href="#compositions">Compositions</a>
-      </nav>
-    </div>
-    <div class="keys-wrap pop">
-      <div class="keys" id="keys" role="group" aria-label="A playable octave, C4 to C5"></div>
-      <p class="hand keys-note">C4 to C5</p>
-    </div>
-  </div>
-</section>
-
-<div class="torn"></div>
-
-<section class="band b-velvet" id="piano" aria-labelledby="pi-h">
-  <div class="wrap">
-    <div class="feat" style="align-items:end">
-      <div class="feat-copy pop">
-        <span class="tag">Recordings and prizes</span>
-        <h3 class="big" id="pi-h">At the <em>piano</em></h3>
-      </div>
-      <div class="pop">
-        <p class="lede">Recordings of my playing, my competition results, and my own pieces: a piano concerto, variations, and works for one and two pianos.</p>
-        <div class="notes"><div class="note velvet"><b>1st</b><span>Steinway Piano Competition GCC, 2025</span></div><div class="note"><b>49/50</b><span>ARSM distinction, among the highest recorded globally</span></div></div>
-      </div>
-    </div>
-    <figure class="print prize-print">
-      <button class="zoom" type="button" data-cur="View"><img src="media/prize.webp" width="1588" height="392" loading="lazy" alt="Kevin on stage beside a grand piano, holding a 1st prize winner certificate, with the presenter holding flowers"></button>
-      <figcaption>Receiving a 1st prize on stage</figcaption>
-    </figure>
-    <div class="perf">
-      <figure class="clip big">
-        <video controls preload="none" playsinline poster="media/campanella.webp" src="media/campanella.mp4" width="960" height="540" data-cur="Play"></video>
-        <figcaption><b>Liszt: La Campanella, S. 141 No. 3</b><span>2023, opening 50 seconds</span></figcaption>
-      </figure>
-      <div class="perf-side">
-        <figure class="clip"><video controls preload="none" playsinline poster="media/waldstein-640.webp" src="media/waldstein.mp4" width="960" height="540" data-cur="Play"></video><figcaption><b>Beethoven: "Waldstein" Sonata, I</b><span>2025, opening 50 seconds</span></figcaption></figure>
-        <figure class="clip"><video controls preload="none" playsinline poster="media/gargoyles-640.webp" src="media/gargoyles.mp4" width="960" height="540" data-cur="Play"></video><figcaption><b>Liebermann: Gargoyles, Op. 29 No. 1</b><span>2024, opening 50 seconds</span></figcaption></figure>
-        <figure class="clip"><video controls preload="none" playsinline poster="media/bwv855-640.webp" src="media/bwv855.mp4" width="960" height="540" data-cur="Play"></video><figcaption><b>Bach: Prelude and Fugue in E minor, BWV 855</b><span>2022, opening 50 seconds</span></figcaption></figure>
-      </div>
-    </div>
-    <div class="piano-cols">
       <div>
-        <h3 id="awards">Competitions</h3>
-        <ul class="prizes">
-          <li><span class="yr">2025</span><span>1st prize, 1st Steinway Piano Competition GCC, Dubai</span></li>
-          <li><span class="yr">2025</span><span>Piano award, Young Musicians of the Gulf (also 2022 and 2023)</span></li>
-          <li><span class="yr">2023</span><span>1st prize, New Talent Festival Competition, London</span></li>
-          <li><span class="yr">2022</span><span>3rd prize, Fujairah International Piano Competition</span></li>
-          <li><span class="yr">2022</span><span>3rd prize, "Merci, Maestro!" International Competition of Young Pianists, Brussels</span></li>
-          <li><span class="yr">2019</span><span>ABRSM ARSM Performance Diploma: a near-perfect 49/50 distinction, among the highest recorded ARSM scores globally</span></li>
-        </ul>
+        <h3 class="sub" style="margin-top:1rem">School and other</h3>
+        <div class="ledger scroll-x">
+          <table class="data">
+            <tbody>
+              <tr><td>2025</td><td>GCSEs, straight 9s, and Pearson Edexcel High Achiever Award</td><td class="res">9s</td></tr>
+              <tr><td>2025</td><td>GCSE Music, the highest mark in the world</td><td class="res">194/200</td></tr>
+              <tr><td>2023</td><td>Duke of Edinburgh's International Award</td><td class="res">Bronze</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section tint" id="solutions" aria-labelledby="sol-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">06</span><h2 id="sol-h">Solutions and writing</h2><p>Full written solutions to past olympiad papers, with geometry diagrams drawn in tkz-euclide.</p></div>
+    <div class="rows">
+      <div class="row feature"><h4><span class="tag">Archive</span>Korean Mathematical Olympiad, Round 2</h4><p>Original solutions to past papers, translated from the Korean, with MOHS ratings. 2024 and 2025 so far.</p><a class="go" href="kmo.html">Papers &rarr;</a></div>
+      <div class="row"><h4>British Mathematical Olympiad Round 1, 2026</h4><p>All six problems, with diagrams for the geometry.</p><a class="go" href="solutions/BMO1_2026_Solutions.pdf" target="_blank" rel="noopener">PDF &#8599;</a></div>
+      <div class="row"><h4>European Girls' Mathematical Olympiad 2024</h4><p>All six problems, with MOHS ratings.</p><a class="go" href="solutions/EGMO_2024_Solutions.pdf" target="_blank" rel="noopener">PDF &#8599;</a></div>
+      <div class="row"><h4>IMO Shortlist 2025, G1 to G3</h4><p>The first three geometry problems.</p><a class="go" href="solutions/ISL_2025_sol.pdf" target="_blank" rel="noopener">PDF &#8599;</a></div>
+      <div class="row"><h4>Regional Mathematical Olympiad 2026 (India)</h4><p>All six problems of the paper sat on 15 November.</p><a class="go" href="solutions/RMO_2026_Solutions.pdf" target="_blank" rel="noopener">PDF &#8599;</a></div>
+      <div class="row"><h4>PUMaC Individual Finals, geometry</h4><p>Six proof-based geometry problems from Division A, 2013 to 2025.</p><a class="go" href="solutions/PUMaC_Geometry_Solutions.pdf" target="_blank" rel="noopener">PDF &#8599;</a></div>
+      <div class="row"><h4>BMO Round 2, 2011</h4><p>Solutions to all four problems.</p><a class="go" href="solutions/BMO2_2011_Sol.pdf" target="_blank" rel="noopener">PDF &#8599;</a></div>
+      <div class="row"><h4>AMC 12B 2026</h4><p>All 25 problems, with diagrams where a figure helps.</p><a class="go" href="solutions/AMC12B_2026_Solutions.pdf" target="_blank" rel="noopener">PDF &#8599;</a></div>
+      <div class="row"><h4>UKMT Senior Mathematical Challenge 2026</h4><p>All 25 problems, with the diagrams redrawn.</p><a class="go" href="solutions/UKMT_SMC_2026_Solutions.pdf" target="_blank" rel="noopener">PDF &#8599;</a></div>
+      <div class="row"><h4>Purple Comet! Math Meet 2026</h4><p>All 30 High School problems.</p><a class="go" href="solutions/PC.pdf" target="_blank" rel="noopener">PDF &#8599;</a></div>
+    </div>
+    <h3 class="sub">Writing</h3>
+    <div class="rows">
+      <div class="row"><h4><span class="tag">Maths Society magazine, print</span>The legendary 12-coin problem</h4><p>Twelve coins, at most one fake, a balance and three weighings. The article solves the problem by minimax casework, then with a 3 &times; 12 weighing matrix whose readings identify the fake coin.</p><span></span></div>
+      <div class="row"><h4><span class="tag">Original mock paper</span>Kevin's Mathematical Olympiad</h4><p>A BMO1-style paper I wrote, with solutions.</p><a class="go" href="https://kevinvariant.com/Mock_BMO.pdf" target="_blank" rel="noopener">PDF &#8599;</a></div>
+      <div class="row"><h4><span class="tag">Problem sets</span>The HU Collection</h4><p>Invariants, symmetry and combinatorial processes, in two parts.</p><a class="go" href="https://kevinvariant.com/Hu_Collection_Part_1.pdf" target="_blank" rel="noopener">PDF &#8599;</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects" aria-labelledby="proj-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">07</span><h2 id="proj-h">Projects</h2><p>Software I have written, mostly for maths students, and one tool for pianists.</p></div>
+    <div class="entries">
+      <article class="entry">
+        <div>
+          <div class="entry-top"><span class="tag">Website</span><span class="status">2025 to now</span></div>
+          <h3>Kevinvariant</h3>
+          <div class="body">
+            <p>A free site for Oxbridge admissions tests and olympiads, with original mock papers, worked solutions and practice tools.</p>
+            <p>Smart Practice is an adaptive test built on item response theory. The browser keeps a posterior for the student's ability on a grid and serves the most informative question next. Every week a GitHub Action refits question difficulty from anonymous answers by Bayes-modal EM. In simulation, adaptive selection reached a standard error of 0.4 in 11 questions, where random practice needed 30.</p>
+          </div>
+          <div class="figs">
+            <div><b>12</b><span>TMUA mock sets</span></div>
+            <div><b>6</b><span>ESAT mock sets</span></div>
+          </div>
+          <div class="links"><a class="btn primary" href="https://kevinvariant.com" target="_blank" rel="noopener">kevinvariant.com <span class="arr">&#8599;</span></a></div>
+          <div class="chips"><span>JavaScript</span><span>Python</span><span>Item response theory</span></div>
+        </div>
+        <figure>
+          <div class="frame"><button class="shot" type="button" data-zoom="media/kevinvariant.webp" aria-label="Enlarge the Kevinvariant screenshot"><img src="media/kevinvariant-800.webp" width="1600" height="1000" loading="lazy" alt="The Kevinvariant home page, with a triangle showing its incircle and circumcircle"></button></div>
+          <figcaption>The Kevinvariant home page.</figcaption>
+        </figure>
+      </article>
+
+      <article class="entry">
+        <div>
+          <div class="entry-top"><span class="tag">Web app</span><span class="status">First draft</span></div>
+          <h3>Cevian</h3>
+          <div class="body">
+            <p>A ranked practice site for contest maths. Problems climb a kyu ladder from 8 kyu (AMC 8) to 1 kyu (the hardest olympiad proofs).</p>
+            <p>The site is static files with no backend, so answers are stored as salted hashes. Proof problems get a LaTeX editor and a rubric, and duels run against a timed opponent with an Elo rating.</p>
+          </div>
+          <div class="figs">
+            <div><b>110</b><span>problems in the first draft</span></div>
+            <div><b>8 to 1</b><span>kyu, from AMC 8 to olympiad proofs</span></div>
+          </div>
+          <div class="links"><a class="btn" href="https://github.com/kevinvariant08/cevian" target="_blank" rel="noopener">Code on GitHub <span class="arr">&#8599;</span></a></div>
+        </div>
+        <figure>
+          <div class="frame"><button class="shot" type="button" data-zoom="media/cevian.webp" aria-label="Enlarge the Cevian screenshot"><img src="media/cevian-800.webp" width="1600" height="1000" loading="lazy" alt="Cevian home page, with a problem card and the kyu ladder from 8 kyu to 1 kyu"></button></div>
+          <figcaption>The kyu ladder.</figcaption>
+        </figure>
+      </article>
+
+      <article class="entry solo">
+        <div>
+          <div class="entry-top"><span class="tag">With Marc Al Kareh</span></div>
+          <h3>FingerFlow</h3>
+          <div class="body">
+            <p>FingerFlow takes a photo of a score and the player's hand span and suggests piano fingerings that suit those hands. Each finger-to-finger move gets a biomechanical cost from key geometry, span scaled to the hand, legato and tempo, and a second-order Viterbi decoder finds the cheapest sequence. The weights are learnt from the PIG dataset of human fingerings. Human pianists agree with each other on 71.4% of fingerings, which is the upper limit for any model.</p>
+          </div>
+          <div class="links"><a class="btn" href="https://github.com/MarcAlKareh/fingerflow" target="_blank" rel="noopener">Code on GitHub <span class="arr">&#8599;</span></a></div>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub">Smaller projects</h3>
+    <div class="rows">
+      <div class="row"><h4><span class="tag">A-level NEA</span>Way2Class</h4><p>Campus navigation that routes around busy corridors, using A* with vector pruning, a 3NF database and simulated live congestion.</p><span></span></div>
+      <div class="row"><h4><span class="tag">Probability</span>Crowds as Markov chains</h4><p>Pedestrians as a Markov chain on a graph of the school, with one parameter moving them from random to purposeful walks.</p><span></span></div>
+      <div class="row"><h4><span class="tag">Signal processing</span>Taking a piano note apart</h4><p>Fourier models of musical notes to analyse and resynthesise them, with spectrograms, FFT and STFT in Python.</p><span></span></div>
+      <div class="row"><h4><span class="tag">UAE InnovAIte Hackathon 2025</span>PlanIt</h4><p>An AI timetable that weighs stress and priority to ease teenagers' workloads.</p><span></span></div>
+      <div class="row"><h4><span class="tag">Code Battle 2025</span>Focus leaderboard</h4><p>A screen-time tracker with a live leaderboard that rewards deep focus. 5th of 30 teams.</p><span></span></div>
+      <div class="row"><h4><span class="tag">Game, with Kavish</span>Kung Fooled</h4><p>A platformer in ten art styles where every stage hides traps.</p><a class="go" href="https://github.com/KavishM23/kung-fooled" target="_blank" rel="noopener">Code &#8599;</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section tint" id="music" aria-labelledby="music-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">08</span><h2 id="music-h">Music</h2><p>I have played the piano since I was three and have won prizes in four countries. I also compose, for solo piano, two pianos and piano with strings.</p></div>
+    <div class="figs" style="margin:0 0 1.6rem;background:var(--surface)">
+      <div><b>1st</b><span>Steinway Piano Competition GCC, 2025</span></div>
+      <div><b>49/50</b><span>ARSM diploma, among the highest recorded</span></div>
+      <div><b>194/200</b><span>GCSE Music, the highest mark in the world</span></div>
+    </div>
+    <figure class="photo"><img src="media/prize.webp" width="1588" height="392" loading="lazy" alt="Kevin on stage beside a grand piano, holding a 1st prize certificate"><figcaption>Receiving a 1st prize on stage.</figcaption></figure>
+
+    <h3 class="sub">Recordings</h3>
+    <div class="recs">
+      <figure><video controls preload="none" playsinline poster="media/campanella.webp" src="media/campanella.mp4" width="960" height="540"></video><figcaption>Liszt, <i>La Campanella</i>, S. 141 No. 3<span>2023, opening 50 seconds</span></figcaption></figure>
+      <figure><video controls preload="none" playsinline poster="media/waldstein-640.webp" src="media/waldstein.mp4" width="960" height="540"></video><figcaption>Beethoven, Sonata Op. 53 "Waldstein", I<span>2025, opening 50 seconds</span></figcaption></figure>
+      <figure><video controls preload="none" playsinline poster="media/gargoyles-640.webp" src="media/gargoyles.mp4" width="960" height="540"></video><figcaption>Liebermann, <i>Gargoyles</i>, Op. 29 No. 1<span>2024, opening 50 seconds</span></figcaption></figure>
+      <figure><video controls preload="none" playsinline poster="media/bwv855-640.webp" src="media/bwv855.mp4" width="960" height="540"></video><figcaption>Bach, Prelude and Fugue in E minor, BWV 855<span>2022, opening 50 seconds</span></figcaption></figure>
+    </div>
+
+    <div class="two-col" style="margin-top:2.6rem;align-items:start">
+      <div>
+        <h3 class="sub" style="margin-top:0">Competitions and diplomas</h3>
+        <div class="ledger">
+          <table class="data">
+            <tbody>
+              <tr><td>2025</td><td>1st Steinway Piano Competition GCC, Dubai</td><td class="res">1st prize</td></tr>
+              <tr><td>2025</td><td>Young Musicians of the Gulf (also 2022 and 2023)</td><td class="res">Piano award</td></tr>
+              <tr><td>2023</td><td>New Talent Festival Competition, London</td><td class="res">1st prize</td></tr>
+              <tr><td>2022</td><td>Fujairah International Piano Competition</td><td class="res">3rd prize</td></tr>
+              <tr><td>2022</td><td>"Merci, Maestro!" International Competition of Young Pianists, Brussels</td><td class="res">3rd prize</td></tr>
+              <tr><td>2019</td><td>ABRSM ARSM Performance Diploma, distinction</td><td class="res">49/50</td></tr>
+            </tbody>
+          </table>
+        </div>
         <div class="report">
-          <a href="certificates/Hu_ABRSM_ARSM_examiner_report.pdf" target="_blank" rel="noopener" data-cur="Read"><img src="media/arsm-report.webp" width="560" height="792" loading="lazy" alt="The handwritten ABRSM ARSM examiner's report for Kaiyang Hu, piano, total mark 49"></a>
+          <a href="certificates/Hu_ABRSM_ARSM_examiner_report.pdf" target="_blank" rel="noopener"><img src="media/arsm-report.webp" width="560" height="792" loading="lazy" alt="The handwritten ABRSM ARSM examiner's report for Kaiyang Hu, piano, total mark 49"></a>
           <div>
             <blockquote>"A truly outstanding performance today in all ways: musically, technically and with a very fine sense of style."</blockquote>
-            <p class="mono">Examiner, May 2019. Pieces 29/30, performance as a whole 20/20. Total 49/50.</p>
-            <p style="margin-top:.5rem"><a href="certificates/Hu_ABRSM_ARSM_examiner_report.pdf" target="_blank" rel="noopener">Read the full report ↗</a></p>
+            <p>Examiner's report, May 2019. Pieces 29/30, performance as a whole 20/20, total 49/50.</p>
+            <p><a href="certificates/Hu_ABRSM_ARSM_examiner_report.pdf" target="_blank" rel="noopener">Full report (PDF) &#8599;</a></p>
           </div>
         </div>
       </div>
       <div>
-        <h3 id="compositions">Compositions</h3>
-        <ol class="tracks" id="tracks">
-          <li class="track" data-src="media/homecoming.mp3"><button class="play" type="button" aria-pressed="false" aria-label="Play Homecoming" data-cur="Play"></button><div class="t"><b>Homecoming</b><span>Newest piece</span><div class="tbar"><i></i></div></div><time>0:00</time></li>
-          <li class="track" data-src="media/piano-concerto-1.mp3"><button class="play" type="button" aria-pressed="false" aria-label="Play Piano Concerto No. 1" data-cur="Play"></button><div class="t"><b>Piano Concerto No. 1 in D minor: I.</b><span>Piano, violins and cellos</span><div class="tbar"><i></i></div></div><time>0:00</time></li>
-          <li class="track" data-src="media/beethoven-variations.mp3"><button class="play" type="button" aria-pressed="false" aria-label="Play Variations on Beethoven's Seventh" data-cur="Play"></button><div class="t"><b>Variations on Beethoven's Seventh</b><span>Two pianos</span><div class="tbar"><i></i></div></div><time>0:00</time></li>
-          <li class="track" data-src="media/drift.mp3"><button class="play" type="button" aria-pressed="false" aria-label="Play Drift" data-cur="Play"></button><div class="t"><b>Drift</b><span>Two pianos, minimalist</span><div class="tbar"><i></i></div></div><time>0:00</time></li>
-          <li class="track" data-src="media/allegro-in-bb.mp3"><button class="play" type="button" aria-pressed="false" aria-label="Play Allegro in B flat" data-cur="Play"></button><div class="t"><b>Allegro in B♭</b><span>Piano</span><div class="tbar"><i></i></div></div><time>0:00</time></li>
-          <li class="track" data-src="media/impromptu-in-eb.mp3"><button class="play" type="button" aria-pressed="false" aria-label="Play Impromptu in E flat" data-cur="Play"></button><div class="t"><b>Impromptu in E♭</b><span>Piano</span><div class="tbar"><i></i></div></div><time>0:00</time></li>
-          <li class="track" data-src="media/lullaby-in-ab.mp3"><button class="play" type="button" aria-pressed="false" aria-label="Play Lullaby in A flat" data-cur="Play"></button><div class="t"><b>Lullaby in A♭</b><span>Piano</span><div class="tbar"><i></i></div></div><time>0:00</time></li>
-          <li class="track" data-src="media/berceuse-in-d.mp3"><button class="play" type="button" aria-pressed="false" aria-label="Play Berceuse in D major" data-cur="Play"></button><div class="t"><b>Berceuse in D major</b><span>Piano</span><div class="tbar"><i></i></div></div><time>0:00</time></li>
-        </ol>
-        <p class="soft" style="font-size:.82rem;margin-top:1rem">Rendered from my scores with the Salamander Grand Piano samples by Alexander Holm (CC BY 3.0).</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="torn"></div>
-
-<section class="band b-navy chapter small" id="projects" aria-labelledby="proj-h">
-  <div class="wrap">
-    <p class="part">Also</p>
-    <h2 class="chapter-title" id="proj-h" style="font-size:clamp(2.8rem,7vw,5.6rem)">Projects</h2>
-    <p class="lede soft">Software I've written, mostly for maths students, and one tool for pianists.</p>
-  </div>
-</section>
-
-<div class="torn"></div>
-
-<section class="band b-mist" id="kevinvariant" aria-labelledby="kv-h">
-  <div class="wrap">
-    <div class="feat">
-      <div class="feat-copy pop">
-        <span class="tag">Website, 2025 to now</span>
-        <h3 class="title" id="kv-h">Kevinvariant</h3>
-        <p class="lede">My free site for Oxbridge admissions tests and olympiads: original mock papers with worked solutions, and practice tools.</p>
-        <div class="notes">
-          <div class="note"><b>12</b><span>TMUA mock sets, A to L</span></div>
-          <div class="note dark"><b>6</b><span>ESAT mock sets, A to F</span></div>
+        <h3 class="sub" style="margin-top:0">Compositions</h3>
+        <div class="rows tracks">
+          <div class="row"><h4>Homecoming<span class="tag" style="display:block;margin-top:.2rem">Piano, newest</span></h4><audio controls preload="none" src="media/homecoming.mp3"></audio></div>
+          <div class="row"><h4>Piano Concerto No. 1 in D minor, I<span class="tag" style="display:block;margin-top:.2rem">Piano, violins and cellos</span></h4><audio controls preload="none" src="media/piano-concerto-1.mp3"></audio></div>
+          <div class="row"><h4>Variations on Beethoven's Seventh<span class="tag" style="display:block;margin-top:.2rem">Two pianos</span></h4><audio controls preload="none" src="media/beethoven-variations.mp3"></audio></div>
+          <div class="row"><h4>Drift<span class="tag" style="display:block;margin-top:.2rem">Two pianos, minimalist</span></h4><audio controls preload="none" src="media/drift.mp3"></audio></div>
+          <div class="row"><h4>Allegro in B&#9837;<span class="tag" style="display:block;margin-top:.2rem">Piano</span></h4><audio controls preload="none" src="media/allegro-in-bb.mp3"></audio></div>
+          <div class="row"><h4>Impromptu in E&#9837;<span class="tag" style="display:block;margin-top:.2rem">Piano</span></h4><audio controls preload="none" src="media/impromptu-in-eb.mp3"></audio></div>
+          <div class="row"><h4>Lullaby in A&#9837;<span class="tag" style="display:block;margin-top:.2rem">Piano</span></h4><audio controls preload="none" src="media/lullaby-in-ab.mp3"></audio></div>
+          <div class="row"><h4>Berceuse in D major<span class="tag" style="display:block;margin-top:.2rem">Piano</span></h4><audio controls preload="none" src="media/berceuse-in-d.mp3"></audio></div>
         </div>
-        <div class="links" style="margin-top:1rem"><a class="pill solid mag" href="https://kevinvariant08.github.io/" target="_blank" rel="noopener" data-cur="Visit">Visit the site <span class="arr">↗</span></a></div>
+        <p class="small muted" style="margin-top:.8rem">Rendered from my scores with the Salamander Grand Piano samples by Alexander Holm (CC BY 3.0).</p>
       </div>
-      <figure class="print" style="--r:1.6deg">
-        <button class="zoom" type="button" data-cur="View"><img src="media/kevinvariant-800.webp" srcset="media/kevinvariant-800.webp 800w, media/kevinvariant.webp 1600w" sizes="(max-width: 900px) 92vw, 42rem" width="1600" height="1000" loading="lazy" alt="The Kevinvariant home page, with a draggable triangle showing its incircle and circumcircle"></button>
-        <figcaption>kevinvariant08.github.io</figcaption>
-      </figure>
-    </div>
-    <ol class="steps"><li><span>Mock papers</span></li><li><span>Item response theory</span></li><li><span>Adaptive practice</span></li><li><span>Weekly recalibration</span></li><li><span><b>Live</b></span></li></ol>
-    <div class="meta-row">
-      <details class="more-story"><summary><i>+</i> How Smart Practice works</summary>
-        <div class="story"><p>Smart Practice is an adaptive test built on item response theory. In the browser it keeps a posterior for the student's ability on a grid and serves the most informative question next.</p><p>Every week a GitHub Action refits question difficulty from anonymous answers by Bayes-modal EM and opens a pull request. In simulation, adaptive selection reached a standard error of 0.4 in 11 questions, where random practice needed 30.</p><p>The site also has a proof marker, a mock Oxbridge interview simulator, a Trap Map that names the mistake behind each wrong option, and duels.</p></div>
-      </details>
-      <div class="chips"><span>JavaScript</span><span>Python</span><span>Item response theory</span></div>
     </div>
   </div>
 </section>
 
-<div class="torn"></div>
-
-<section class="band b-paper" id="cevian" aria-labelledby="cev-h">
-  <div class="wrap feat flip">
-    <div class="feat-copy pop">
-      <span class="tag velvet">Web app, first draft</span>
-      <h3 class="title" id="cev-h">Cevian</h3>
-      <p class="lede">A ranked dojo for contest maths. Problems climb a kyu ladder from 8 kyu (AMC 8) to 1 kyu (the hardest olympiad proofs).</p>
-      <div class="notes">
-        <div class="note mist"><b>110</b><span>problems in the first draft</span></div>
-        <div class="note"><b>8 → 1</b><span>kyu, from AMC 8 to IMO-level proofs</span></div>
-      </div>
-      <p class="soft" style="max-width:34rem;margin-top:.6rem">Static files with no backend, so answers are stored as salted hashes. Proof problems get a LaTeX editor and a rubric; duels run against a timed opponent with an Elo rating.</p>
-      <div class="links"><a class="pill mag" href="https://github.com/kevinvariant08/cevian" target="_blank" rel="noopener" data-cur="Code">Code on GitHub <span class="arr">↗</span></a></div>
-    </div>
-    <figure class="print" style="--r:-1.4deg">
-      <button class="zoom" type="button" data-cur="View"><img src="media/cevian-800.webp" srcset="media/cevian-800.webp 800w, media/cevian.webp 1600w" sizes="(max-width: 900px) 92vw, 42rem" width="1600" height="1000" loading="lazy" alt="Cevian home page: a problem card and the kyu belt ladder from 8 kyu to 1 kyu"></button>
-      <figcaption>The kyu ladder</figcaption>
-    </figure>
-  </div>
-</section>
-
-<div class="torn"></div>
-
-<section class="band b-navy" id="fingerflow" aria-labelledby="ff-h">
-  <div class="wrap feat">
-    <div class="feat-copy pop">
-      <span class="tag">With Marc Al Kareh</span>
-      <h3 class="title" id="ff-h">FingerFlow</h3>
-      <p class="lede soft">Upload a photo of a score and your hand span, and FingerFlow suggests piano fingerings that suit your hands.</p>
-      <div class="notes">
-        <div class="note"><b>71.4%</b><span>agreement between human pianists, the upper limit for any model</span></div>
-      </div>
-      <p class="soft" style="max-width:34rem;margin-top:.6rem">Each finger-to-finger move gets a biomechanical cost (key geometry, span scaled to the hand, legato, tempo), and a second-order Viterbi decoder finds the cheapest sequence. Weights are learnt from the PIG dataset of human fingerings.</p>
-      <div class="links"><a class="pill solid mag" href="https://github.com/MarcAlKareh/fingerflow" target="_blank" rel="noopener" data-cur="Code">Code on GitHub <span class="arr">↗</span></a></div>
-    </div>
-    <figure class="blue" style="margin:0">
-      <svg class="kbd" id="kbd" viewBox="0 0 560 200" role="img" aria-label="A right-hand fingering for a C major scale: 1 2 3 1 2 3 4 5, with the thumb passing under after E"></svg>
-      <figcaption class="blue-cap"><span>Fig. 3, C major, right hand</span><span>Thumb passes under after E</span></figcaption>
-    </figure>
-  </div>
-</section>
-
-<div class="torn"></div>
-
-<section class="band b-deep" id="more-projects" aria-labelledby="more-h">
+<section class="section" id="leadership" aria-labelledby="lead-h">
   <div class="wrap">
-    <h3 class="big centre" id="more-h" style="font-size:clamp(2.4rem,5.6vw,4.6rem)">Smaller projects <em>&amp; experiments</em></h3>
-    <div class="cards">
-      <div class="card"><span class="k">A-level NEA</span><h3>Way2Class</h3><p>Campus navigation that routes around busy corridors, using A* with vector pruning, a 3NF database and simulated live congestion.</p></div>
-      <div class="card"><span class="k">Probability</span><h3>Crowds as Markov chains</h3><p>Pedestrians as a Markov chain on a graph of the school, with one parameter moving them from random to purposeful walks.</p></div>
-      <div class="card"><span class="k">Signal processing</span><h3>Taking a piano note apart</h3><p>Fourier models of musical notes to analyse and resynthesise them, with spectrograms, FFT and STFT in Python.</p></div>
-      <a class="card" href="https://github.com/KavishM23/kung-fooled" target="_blank" rel="noopener" data-cur="Code"><span class="k">Game, with Kavish</span><h3>Kung Fooled</h3><p>A troll platformer in ten art styles where every stage hides traps.</p><span class="go">Code ↗</span></a>
-      <div class="card"><span class="k">UAE InnovAIte Hackathon 2025</span><h3>PlanIt</h3><p>An AI timetable that weighs stress and priority to ease teenagers' workloads.</p></div>
-      <div class="card"><span class="k">Code Battle 2025, 5th of 30</span><h3>Focus leaderboard</h3><p>A screen-time tracker with a live leaderboard that rewards deep focus.</p></div>
+    <div class="sec-head"><span class="num">09</span><h2 id="lead-h">Leadership, courses and experience</h2></div>
+    <div class="two-col">
+      <div>
+        <h3 class="sub" style="margin-top:0">Leading and teaching</h3>
+        <div class="ledger">
+          <table class="data">
+            <tbody>
+              <tr><td>2025 to now</td><td><b>Deputy Head, Dubai College Mathematics Society</b><br><span class="muted small">Running internal and inter-school competitions, writing olympiad questions and publishing the magazine</span></td></tr>
+              <tr><td>2025 to now</td><td><b>Head, Applied Maths Club</b><br><span class="muted small">Weekly olympiad sessions for Years 9 to 11, with problems I write</span></td></tr>
+              <tr><td>2024 to now</td><td><b>Student teaching assistant and class captain</b><br><span class="muted small">Maths and modern languages classes</span></td></tr>
+              <tr><td></td><td><b>Tutor</b><br><span class="muted small">GCSE maths and beginner olympiad problems for younger students</span></td></tr>
+              <tr><td>3 years</td><td><b>Computer Science Society</b><br><span class="muted small">Hackathons, and helped design DC Carshare, a student carpooling app</span></td></tr>
+              <tr><td></td><td><b>Piano ensembles</b><br><span class="muted small">School concerts</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <h3 class="sub" style="margin-top:0">Courses and experience</h3>
+        <div class="ledger">
+          <table class="data">
+            <tbody>
+              <tr><td>Aug 2026</td><td><b>Mathematics programme, St Catharine's College, Cambridge</b><br><span class="muted small">Research paper on random walks on lattices and graphs</span></td></tr>
+              <tr><td>Dec 2025</td><td><b>Mathematical Modelling and Scenario-Based Practice (XLAB)</b><br><span class="muted small">ASEEDER at SUAT, Shenzhen. Investment, flight-scheduling and epidemic models in Python, and the denoising project</span></td></tr>
+              <tr><td>Dec 2025</td><td><b>Intern, IT project management, AAMER Logistics</b><br><span class="muted small">Abu Dhabi. Power BI analysis and project plans for two apps</span></td></tr>
+              <tr><td>Aug 2025</td><td><b>Dukes Cambridge Summer School, Sciences and Technology</b><br><span class="muted small">Two-week STEM pathway, with a tutor recommendation</span></td></tr>
+              <tr><td>Online</td><td><b>Introduction to Probability (STAT110x)</b><br><span class="muted small">HarvardX on edX</span></td></tr>
+              <tr><td>Online</td><td><b>Number Theory</b><br><span class="muted small">Stanford Pre-Collegiate Studies</span></td></tr>
+              <tr><td>Online</td><td><b>Audio Signal Processing for Music Applications</b><br><span class="muted small">Coursera</span></td></tr>
+              <tr><td>Online</td><td><b>Mathematics at the p-adic level</b><br><span class="muted small">Unifrog MOOC</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
     </div>
   </div>
 </section>
-
-<div class="torn"></div>
-
-<section class="band b-paper" id="courses" aria-label="Courses, certificates and leadership">
-  <div class="wrap two">
-    <div class="pop">
-      <h2 class="title" style="font-size:clamp(2rem,4vw,3.2rem)">Courses &amp; certificates</h2>
-      <ul class="entries">
-        <li><b>Mathematical Modelling and Scenario-Based Practice (XLAB)</b><span class="meta">ASEEDER at SUAT, Shenzhen. <i>27 to 31 December 2025.</i> Investment, flight-scheduling and epidemic models in Python, and the denoising project above</span></li>
-        <li><b>Introduction to Probability (STAT110x)</b><span class="meta">HarvardX on edX</span></li>
-        <li><b>Number Theory</b><span class="meta">Stanford Pre-Collegiate Studies</span></li>
-        <li><b>Mathematics programme</b><span class="meta">St Catharine's College, Cambridge. <i>August 2026.</i> Research paper: <a href="papers/Random_Walk_on_Lattices_and_Graphs.pdf" target="_blank" rel="noopener" style="color:var(--velvet)">Random Walk on Lattices and Graphs</a></span></li>
-        <li><b>Audio Signal Processing for Music Applications</b><span class="meta">Coursera</span></li>
-        <li><b>Mathematics at the p-adic level</b><span class="meta">Unifrog MOOC</span></li>
-        <li><b>Dukes Cambridge Summer School, Sciences and Technology</b><span class="meta"><i>August 2025.</i> Two-week STEM pathway, with a tutor recommendation</span></li>
-        <li><b>Intern, IT project management</b><span class="meta">AAMER Logistics, Abu Dhabi. <i>8 to 16 December 2025.</i> Power BI analysis and project plans for two apps</span></li>
-      </ul>
-    </div>
-    <div class="pop">
-      <h2 class="title" style="font-size:clamp(2rem,4vw,3.2rem)">Leading &amp; teaching</h2>
-      <ul class="entries">
-        <li><b>Deputy Head, Dubai College Mathematics Society</b><span class="meta"><i>September 2025 to now.</i> Running internal and inter-school competitions, writing olympiad questions and publishing the magazine</span></li>
-        <li><b>Head, Applied Maths Club</b><span class="meta"><i>October 2025 to now.</i> Weekly olympiad sessions for Years 9 to 11, with problems I write</span></li>
-        <li><b>Student teaching assistant and class captain</b><span class="meta"><i>September 2024 to now.</i> Maths and modern languages classes</span></li>
-        <li><b>Tutor</b><span class="meta">GCSE maths and beginner olympiad problems for younger students</span></li>
-        <li><b>Computer Science Society</b><span class="meta">Three years of hackathons; helped design DC Carshare, a student carpooling app</span></li>
-        <li><b>Piano ensembles</b><span class="meta">School concerts</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<div class="torn"></div>
-
-<footer class="band b-deep contact" id="contact" aria-labelledby="ct-h">
-  <div class="wrap">
-    <h2 class="giant" id="ct-h">Contact<i>.</i></h2>
-    <div class="contact-row">
-      <a class="addr" href="mailto:kevin96496@gmail.com" data-cur="Email">kevin96496@gmail.com</a>
-      <button class="pill solid mag copy" type="button" data-copy="kevin96496@gmail.com" data-cur="Copy">Copy email</button>
-      <a class="pill mag" href="https://www.linkedin.com/in/kevin-hu-83522829b/" target="_blank" rel="noopener">LinkedIn <span class="arr">↗</span></a>
-    </div>
-    <div class="contact-row" style="margin-top:1rem">
-      <a class="addr" href="tel:+971505206658" style="border-bottom-color:rgba(243,241,236,.35)">+971 50 520 6658</a>
-      <button class="pill mag copy" type="button" data-copy="+971 50 520 6658" data-cur="Copy">Copy number</button>
-      <a class="pill mag" href="https://github.com/kevinvariant08" target="_blank" rel="noopener">GitHub <span class="arr">↗</span></a>
-      <a class="pill mag" href="https://www.instagram.com/kevinvariant/" target="_blank" rel="noopener">Instagram <span class="arr">↗</span></a>
-    </div>
-    <div class="foot"><span>Kaiyang (Kevin) Hu, academic portfolio</span><span>Updated November 2026</span><a href="#top">Back to the top ↑</a></div>
-  </div>
-</footer>
 
 </main>
 
-<dialog class="viewer" id="viewer" aria-label="Full-size image" data-lenis-prevent><button class="round" type="button" aria-label="Close image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><img alt=""></dialog>
+<footer class="contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">10</span><h2 id="ct-h">Contact</h2></div>
+    <a class="addr" href="mailto:kevin96496@gmail.com">kevin96496@gmail.com</a>
+    <div class="links" style="margin-top:1.6rem">
+      <a class="btn" href="tel:+971505206658">+971 50 520 6658</a>
+      <a class="btn" href="https://www.linkedin.com/in/kevin-hu-83522829b/" target="_blank" rel="noopener">LinkedIn <span class="arr">&#8599;</span></a>
+      <a class="btn" href="https://github.com/kevinvariant08" target="_blank" rel="noopener">GitHub <span class="arr">&#8599;</span></a>
+      <a class="btn" href="https://kevinvariant.com" target="_blank" rel="noopener">Kevinvariant <span class="arr">&#8599;</span></a>
+      <a class="btn" href="https://www.instagram.com/kevinvariant/" target="_blank" rel="noopener">Instagram <span class="arr">&#8599;</span></a>
+    </div>
+    <div class="foot"><span>&copy; 2026 Kaiyang (Kevin) Hu, Dubai College</span><span>Updated December 2026</span><a href="#top">Back to the top &uarr;</a></div>
+  </div>
+</footer>
 
-<div class="cur" id="cur" aria-hidden="true"><span class="dot"></span><span class="lbl"></span></div>
+<dialog class="viewer" id="viewer" aria-label="Full-size image"><button type="button">Close</button><img alt=""></dialog>
 
-<script src="vendor/gsap.min.js"></script>
-<script src="vendor/ScrollTrigger.min.js"></script>
-<script src="vendor/lenis.min.js"></script>
-<script src="js/site.js"></script>
-<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
-<script type="module" src="js/scenes.js"></script>
+<script src="js/academic.js"></script>
 </body>
 </html>

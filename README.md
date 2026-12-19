@@ -1,8 +1,8 @@
 # Kaiyang (Kevin) Hu
 
-Source of my academic portfolio: research, the olympiad geometry book *Beyond the Incenter*, writing, projects, honours and piano.
+Source of my academic portfolio: research, the olympiad geometry collection *Beyond the Incenter*, olympiad results and solutions, projects and piano.
 
-It is a single static page (`index.html`) with no build step. `css/site.css` and `js/site.js` handle the layout, smooth scrolling (Lenis), torn-paper edges, menu, music player, cursor and the interactive figures; `js/scenes.js` draws the hero objects and the honours cabinet with three.js. Libraries are self-hosted in `vendor/` (three.js MIT, Lenis MIT, GSAP under its standard licence). Media lives in `media/` and papers in `papers/`. To preview locally:
+It is a static site with no build step. `index.html` is the portfolio and `kmo.html` is the Korean Mathematical Olympiad archive. Both use `css/academic.css`, and `js/academic.js` handles the menu, image enlarging and the Gibbs phenomenon figure. Media lives in `media/`, papers in `papers/` and solution sets in `solutions/`. To preview locally:
 
 ```bash
 python3 -m http.server 8000
